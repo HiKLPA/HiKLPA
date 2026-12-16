@@ -107,7 +107,7 @@ def esc(s):
 
 def font_css():
     faces = []
-    for w in (400, 500, 600, 700, 800):
+    for w in (500, 600, 700):
         p = os.path.join(FONTS, "Barlow-%d.woff2" % w)
         b64 = base64.b64encode(open(p, "rb").read()).decode("ascii")
         faces.append(
@@ -117,7 +117,7 @@ def font_css():
     p = os.path.join(FONTS, "NotoSansSC-sub.woff2")
     b64 = base64.b64encode(open(p, "rb").read()).decode("ascii")
     faces.append(
-        "@font-face{font-family:'Source Han Sans SC';font-style:normal;font-weight:100 900;"
+        "@font-face{font-family:'Source Han Sans SC';font-style:normal;font-weight:500 700;"
         "src:url(data:font/woff2;base64,%s) format('woff2');}" % b64
     )
     return "<style>\n" + "\n".join(faces) + "\n</style>"
@@ -182,7 +182,7 @@ def build_card_group(c, x, y, W, H):
     parts.append(f'<rect x="0" y="0" width="{CW}" height="1.5" fill="{INK}"/>')
     # 序号
     parts.append(
-        f'<text x="0" y="52" font-family="{FONT}" font-size="48" font-weight="800" '
+        f'<text x="0" y="52" font-family="{FONT}" font-size="48" font-weight="700" '
         f'fill="{RED}">{c["no"]}</text>'
     )
     # 英文分类
@@ -197,14 +197,14 @@ def build_card_group(c, x, y, W, H):
     )
     # 副标题
     parts.append(
-        f'<text x="0" y="118" font-family="{FONT}" font-size="12" font-weight="400" '
+        f'<text x="0" y="118" font-family="{FONT}" font-size="12" font-weight="500" '
         f'fill="{MUTED}">{esc(c["subtitle"])}</text>'
     )
     # 描述
     dy = 144
     for ln in wrap(c["desc"], 12, CW - 8)[:3]:
         parts.append(
-            f'<text x="0" y="{dy}" font-family="{FONT}" font-size="12" font-weight="400" '
+            f'<text x="0" y="{dy}" font-family="{FONT}" font-size="12" font-weight="500" '
             f'fill="{BODY}">{esc(ln)}</text>'
         )
         dy += 18.5
@@ -251,7 +251,7 @@ def build_profile(avatar_img):
     y = 196
     for t in meta:
         meta_svg.append(
-            f'<text x="{M}" y="{y}" font-family="{FONT}" font-size="14" font-weight="400" '
+            f'<text x="{M}" y="{y}" font-family="{FONT}" font-size="14" font-weight="500" '
             f'fill="{MUTED}">{esc(t)}</text>'
         )
         y += 21
@@ -286,7 +286,7 @@ def build_profile(avatar_img):
   <!-- 页眉 -->
   <rect x="{M}" y="32" width="10" height="10" fill="{RED}"/>
   <text x="{M+20}" y="41" font-family="{FONT}" font-size="11" font-weight="600" fill="{INK}">PORTFOLIO — AI PRODUCT MANAGER</text>
-  <text x="{M}" y="132" font-family="{FONT}" font-size="96" font-weight="800" fill="{INK}">HiKLPA<tspan fill="{RED}">.</tspan></text>
+  <text x="{M}" y="132" font-family="{FONT}" font-size="96" font-weight="700" fill="{INK}">HiKLPA<tspan fill="{RED}">.</tspan></text>
   <text x="{M}" y="168" font-family="{FONT}" font-size="18" font-weight="600" fill="{INK}">AI Product Manager &amp; Full-stack Developer</text>
   {chr(10).join("  " + s for s in meta_svg).strip()}
   <image x="{ax}" y="{ay}" width="{AV}" height="{AV}" href="data:image/png;base64,{b64}" preserveAspectRatio="xMidYMid slice"/>
