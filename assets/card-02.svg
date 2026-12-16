@@ -11,10 +11,10 @@
     <text x="0" y="52" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="48" font-weight="700" letter-spacing="-0.25" fill="#D82E2F">02</text>
     <text x="344" y="26.4" text-anchor="end" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" letter-spacing="-0.25" font-weight="600" fill="#717171">AI STRATEGY SIMULATION</text>
     <text x="0" y="84" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#222222">车路云 AI 交通动态管控平台</text>
-    <text x="0" y="108" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#717171">需求调研与分析 / 竞品分析 / LLM 约束</text>
-    <text x="0" y="140" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2D2D2D">响应国家“人工智能+交通运输”相关政策，打造 toB / toG 的交</text>
-    <text x="0" y="158" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2D2D2D">通管控方案验证平台，主要通过 AI 为企业与交管部门提供多维</text>
-    <text x="0" y="176" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2D2D2D">度校验策略与高仿真参考结论</text>
+    <text x="0" y="108" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#717171">需求调研与分析 / 竞品分析 / LLM 约束</text>
+    <text x="0" y="140" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#2D2D2D">响应国家“人工智能+交通运输”相关政策，打造 toB / toG 的交</text>
+    <text x="0" y="158" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#2D2D2D">通管控方案验证平台，主要通过 AI 为企业与交管部门提供多维</text>
+    <text x="0" y="176" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#2D2D2D">度校验策略与高仿真参考结论</text>
     <rect x="0" y="200" width="344" height="1" fill="#E8E8E8"/>
     <text x="0" y="224" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" letter-spacing="-0.25" fill="#D82E2F">VIEW DETAILS →</text>
   </g>

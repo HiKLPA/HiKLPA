@@ -231,14 +231,14 @@ def build_card_group(c, x, y, W, H):
     )
     # 标签行（位于标题下方，辅助灰）
     parts.append(
-        f'<text x="0" y="108" font-family="{FONT}" font-size="12" font-weight="500" '
+        f'<text x="0" y="108" font-family="{FONT}" font-size="12" font-weight="600" '
         f'fill="{MUTED}">{esc(" / ".join(c["tags"]))}</text>'
     )
     # 描述
     dy = 140
     for ln in wrap(c["desc"], 12, CW - 4)[:3]:
         parts.append(
-            f'<text x="0" y="{dy}" font-family="{FONT}" font-size="12" font-weight="500" '
+            f'<text x="0" y="{dy}" font-family="{FONT}" font-size="12" font-weight="600" '
             f'fill="{BODY}">{esc(ln)}</text>'
         )
         dy += 18

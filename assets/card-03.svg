@@ -11,10 +11,10 @@
     <text x="0" y="52" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="48" font-weight="700" letter-spacing="-0.25" fill="#D82E2F">03</text>
     <text x="344" y="26.4" text-anchor="end" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" letter-spacing="-0.25" font-weight="600" fill="#717171">AI LEARNING</text>
     <text x="0" y="84" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#222222">Wordbout 外语学习软件</text>
-    <text x="0" y="108" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#717171">需求调研与分析 / 竞品分析 / 商业方案 / 验证与迭代</text>
-    <text x="0" y="140" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2D2D2D">面向高校四六级与考研人群的 AI 英语学习应用，包含查词与翻</text>
-    <text x="0" y="158" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2D2D2D">译、AI 词汇探索与问答、课程学习、练习与测验、AI 评分与建</text>
-    <text x="0" y="176" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2D2D2D">议等核心功能模块，缓解多工具切换造成的学习中断与数据割裂</text>
+    <text x="0" y="108" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#717171">需求调研与分析 / 竞品分析 / 商业方案 / 验证与迭代</text>
+    <text x="0" y="140" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#2D2D2D">面向高校四六级与考研人群的 AI 英语学习应用，包含查词与翻</text>
+    <text x="0" y="158" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#2D2D2D">译、AI 词汇探索与问答、课程学习、练习与测验、AI 评分与建</text>
+    <text x="0" y="176" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#2D2D2D">议等核心功能模块，缓解多工具切换造成的学习中断与数据割裂</text>
     <rect x="0" y="200" width="344" height="1" fill="#E8E8E8"/>
     <text x="0" y="224" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" letter-spacing="-0.25" fill="#D82E2F">VIEW DETAILS →</text>
   </g>
