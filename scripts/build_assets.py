@@ -248,7 +248,7 @@ def build_profile(avatar_img):
         "1157559639@qq.com",
     ]
     meta_svg = []
-    y = 196
+    y = 224
     for t in meta:
         meta_svg.append(
             f'<text x="{M}" y="{y}" font-family="{FONT}" font-size="14" font-weight="500" '
@@ -285,14 +285,14 @@ def build_profile(avatar_img):
   <!-- 页眉 -->
   <rect x="{M}" y="32" width="10" height="10" fill="{RED}"/>
   <text x="{M+20}" y="41" font-family="{FONT}" font-size="11" font-weight="600" fill="{INK}">PORTFOLIO — AI PRODUCT MANAGER</text>
-  <text x="{M}" y="132" font-family="{FONT}" font-size="96" font-weight="700" fill="{INK}">HiKLPA<tspan fill="{RED}">.</tspan></text>
-  <text x="{M}" y="168" font-family="{FONT}" font-size="18" font-weight="600" fill="{INK}">AI Product Manager &amp; Full-stack Developer</text>
+  <text x="{M}" y="{ay+AV}" font-family="{FONT}" font-size="96" font-weight="700" fill="{INK}">HiKLPA<tspan fill="{RED}">.</tspan></text>
+  <text x="{M}" y="{ay+AV+36}" font-family="{FONT}" font-size="18" font-weight="600" fill="{INK}">AI Product Manager &amp; Full-stack Developer</text>
   {chr(10).join("  " + s for s in meta_svg).strip()}
   <image x="{ax}" y="{ay}" width="{AV}" height="{AV}" href="data:image/png;base64,{b64}" preserveAspectRatio="xMidYMid slice"/>
 
   <!-- 分隔线与栏目 -->
-  <rect x="{M}" y="266" width="{W - M*2}" height="1.5" fill="{INK}"/>
-  <text x="{M}" y="302" font-family="{FONT}" font-size="14" font-weight="700" fill="{INK}">SELECTED PROJECTS</text>
+  <rect x="{M}" y="294" width="{W - M*2}" height="1.5" fill="{INK}"/>
+  <text x="{M}" y="330" font-family="{FONT}" font-size="14" font-weight="700" fill="{INK}">SELECTED PROJECTS</text>
 
   <!-- 网格分隔线 -->
   <rect x="{div_x}" y="{top}" width="1" height="{grid_bottom - top}" fill="{RULE}"/>
