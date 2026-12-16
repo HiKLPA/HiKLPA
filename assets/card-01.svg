@@ -8,14 +8,14 @@
   <rect x="0" y="0" width="408" height="306" fill="#F5F5F5"/>
   <g transform="translate(32,32)">
 <rect x="0" y="0" width="344" height="1" fill="#222222"/>
-    <text x="0" y="52" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="48" font-weight="700" fill="#D82E2F">01</text>
-    <text x="344" y="26.4" text-anchor="end" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#717171">AI ROBOT INTERACTION</text>
+    <text x="0" y="52" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="48" font-weight="700" letter-spacing="-1" fill="#D82E2F">01</text>
+    <text x="344" y="26.4" text-anchor="end" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" letter-spacing="-1" font-weight="600" fill="#717171">AI ROBOT INTERACTION</text>
     <text x="0" y="84" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#222222">PrimebotX 机器人智能情感交互平台</text>
     <text x="0" y="108" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#717171">需求调研与分析 / 交互设计 / LLM 约束</text>
     <text x="0" y="140" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2D2D2D">校企合作科研项目，为提高特定商业化场景中人机交互的情感支</text>
     <text x="0" y="158" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2D2D2D">持、对话仿真与动态感知水平，定制以启元机器人为硬件载体的</text>
     <text x="0" y="176" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2D2D2D">AI 虚拟增值服务及交互平台</text>
     <rect x="0" y="200" width="344" height="1" fill="#E8E8E8"/>
-    <text x="0" y="224" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#D82E2F">VIEW DETAILS →</text>
+    <text x="0" y="224" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" letter-spacing="-1" fill="#D82E2F">VIEW DETAILS →</text>
   </g>
 </svg>
