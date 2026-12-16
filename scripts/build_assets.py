@@ -303,7 +303,7 @@ def build_profile(avatar_img):
   <rect x="{M}" y="{ay+AV+32}" width="{W - M*2}" height="1" fill="{INK}"/>
 
   <!-- 分隔线与栏目 -->
-  <rect x="{M}" y="{C-64}" width="{W - M*2}" height="2" fill="{INK}"/>
+  <rect x="{M}" y="{C-64}" width="{W - M*2}" height="1.5" fill="{INK}"/>
   <text x="{M}" y="{C-40}" font-family="{FONT}" font-size="14" font-weight="700" letter-spacing="-0.25" fill="{INK}">SELECTED PROJECTS</text>
 </svg>
 '''
