@@ -35,7 +35,7 @@ RED = "#D82E2F"
 BG = "#F5F5F5"
 
 # 版式常量
-CW = 344          # 卡片内容宽 (408 - 32*2)
+CW = 360          # 卡片内容宽 (816 - 32*2 - 32) / 2
 CH = 242          # 卡片内容高
 PAD = 32          # 卡片图四周统一内边距
 
@@ -282,7 +282,7 @@ def build_profile(avatar_img):
     ay = 32
 
     CH = 242
-    HEAD_H = 644                 # 页眉图高度（含 32px 栏目带）
+    HEAD_H = 676                 # 页眉图高度（含 32px 栏目带）
     C = HEAD_H                   # 卡片内容顶部（页面坐标）
 
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{HEAD_H}" viewBox="0 0 {W} {HEAD_H}" role="img" aria-label="HiKLPA — AI Product Manager">
@@ -319,16 +319,18 @@ def build_profile(avatar_img):
 
 
 def build_card_svg(c, idx):
-    """单张卡片图 408 宽：左右 32 内边距；首行上留白 0（栏目带已在页眉图内），
-    其余上下均 32，拼合后视觉间距一致且整页仍为 816×1224。"""
-    pt = 0 if idx < 2 else PAD
-    pb = PAD
-    w = CW + PAD * 2
+    """单张卡片图 408 宽：外侧留白 32 对齐页边距，内侧留白 16（两卡相加 = 列间距 32）；
+    首行上留白 0（栏目带已在页眉图内）、下留白 16，第二行上留白 16、下留白 32（行间距 32）。"""
+    pl = PAD if idx % 2 == 0 else PAD // 2
+    pr = PAD // 2 if idx % 2 == 0 else PAD
+    pt = 0 if idx < 2 else PAD // 2
+    pb = PAD // 2 if idx < 2 else PAD
+    w = CW + pl + pr
     h = CH + pt + pb
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{esc(c["title"])}">
   {font_css()}
   <rect x="0" y="0" width="{w}" height="{h}" fill="{BG}"/>
-{build_card_group(c, PAD, pt, CW, CH)}
+{build_card_group(c, pl, pt, CW, CH)}
 </svg>
 '''
     path = os.path.join(ASSETS, "card-%s.svg" % c["no"])
