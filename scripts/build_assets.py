@@ -125,7 +125,7 @@ def font_css():
 
 # ---------------------------------------------------------------- 头像
 
-def build_avatar(size=216):
+def build_avatar(size=192):
     src = AVATAR_SRC if os.path.exists(AVATAR_SRC) else AVATAR_OUT
     im = Image.open(src).convert("RGB").resize((size, size), Image.LANCZOS)
     im.save(AVATAR_OUT)
@@ -256,7 +256,7 @@ def build_profile(avatar_img):
         )
         y += 21
 
-    AV = 108
+    AV = 96
     ax = W - M - AV
     ay = 32
 
