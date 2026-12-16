@@ -237,7 +237,7 @@ def build_card_group(c, x, y, W, H):
 
 def build_profile(avatar_img):
     W = 816
-    M = 40
+    M = 32
     buf = io.BytesIO()
     avatar_img.save(buf, format="PNG")
     b64 = base64.b64encode(buf.getvalue()).decode("ascii")
@@ -258,12 +258,12 @@ def build_profile(avatar_img):
 
     AV = 108
     ax = W - M - AV
-    ay = 44
+    ay = 32
 
     G = 32
     CW = (W - M * 2 - G) // 2
     CH = 272
-    BOTTOM = 40
+    BOTTOM = 32
     # 页面比例 2:3（W=816 → H=1224），多余高度留作项目区上方的空白
     H = W * 3 // 2
     top = H - BOTTOM - (CH * 2 + G)
@@ -284,8 +284,8 @@ def build_profile(avatar_img):
   <rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" fill="none" stroke="#e3e3e3"/>
 
   <!-- 页眉 -->
-  <rect x="{M}" y="40" width="10" height="10" fill="{RED}"/>
-  <text x="{M+20}" y="49" font-family="{FONT}" font-size="11" font-weight="600" letter-spacing="2" fill="{INK}">PORTFOLIO — AI PRODUCT MANAGER</text>
+  <rect x="{M}" y="32" width="10" height="10" fill="{RED}"/>
+  <text x="{M+20}" y="41" font-family="{FONT}" font-size="11" font-weight="600" letter-spacing="2" fill="{INK}">PORTFOLIO — AI PRODUCT MANAGER</text>
   <text x="{M}" y="132" font-family="{FONT}" font-size="80" font-weight="800" letter-spacing="-2" fill="{INK}">HiKLPA<tspan fill="{RED}">.</tspan></text>
   <text x="{M}" y="168" font-family="{FONT}" font-size="18" font-weight="600" fill="{INK}">AI Product Manager &amp; Full-stack Developer</text>
   {chr(10).join("  " + s for s in meta_svg).strip()}
