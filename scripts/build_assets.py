@@ -320,8 +320,8 @@ def build_profile(avatar_img):
   <image x="{ax}" y="{ay}" width="{AV}" height="{AV}" href="data:image/png;base64,{b64}" preserveAspectRatio="xMidYMid slice"/>
 
   <!-- 分隔线与栏目 -->
-  <rect x="{M}" y="266" width="{W - M*2}" height="1.5" fill="{INK}"/>
-  <text x="{M}" y="302" font-family="{FONT}" font-size="14" font-weight="700" fill="{INK}">SELECTED PROJECTS</text>
+  <rect x="{M}" y="{top-76}" width="{W - M*2}" height="1.5" fill="{INK}"/>
+  <text x="{M}" y="{top-40}" font-family="{FONT}" font-size="14" font-weight="700" fill="{INK}">SELECTED PROJECTS</text>
 
 {chr(10).join(cards)}
 </svg>
