@@ -7,7 +7,7 @@
 </style>
   <rect x="0" y="0" width="408" height="258" fill="#F5F5F5"/>
   <g transform="translate(32,0)">
-<rect x="0" y="0" width="360" height="1" fill="#222222"/>
+<rect x="0" y="0" width="360" height="1" fill="#E8E8E8"/>
     <text x="0" y="52" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="48" font-weight="700" letter-spacing="-0.25" fill="#D82E2F">01</text>
     <text x="360" y="26.4" text-anchor="end" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" letter-spacing="-0.25" font-weight="600" fill="#717171">AI ROBOT INTERACTION</text>
     <text x="0" y="84" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#222222">PrimebotX 机器人智能情感交互平台</text>

@@ -210,7 +210,7 @@ def build_card_group(c, x, y, W, H):
     parts = []
 
     # 顶部分隔线
-    parts.append(f'<rect x="0" y="0" width="{CW}" height="1" fill="{INK}"/>')
+    parts.append(f'<rect x="0" y="0" width="{CW}" height="1" fill="{RULE}"/>')
     # 序号
     parts.append(
         f'<text x="0" y="52" font-family="{FONT}" font-size="48" font-weight="700" letter-spacing="-0.25" '
