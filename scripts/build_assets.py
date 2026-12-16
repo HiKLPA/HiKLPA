@@ -213,12 +213,12 @@ def build_card_group(c, x, y, W, H):
     parts.append(f'<rect x="0" y="0" width="{CW}" height="1" fill="{INK}"/>')
     # 序号
     parts.append(
-        f'<text x="0" y="52" font-family="{FONT}" font-size="48" font-weight="700" letter-spacing="-1" '
+        f'<text x="0" y="52" font-family="{FONT}" font-size="48" font-weight="700" letter-spacing="-0.25" '
         f'fill="{RED}">{c["no"]}</text>'
     )
     # 英文分类
     parts.append(
-        f'<text x="{CW}" y="26.4" text-anchor="end" font-family="{FONT}" font-size="12" letter-spacing="-1" '
+        f'<text x="{CW}" y="26.4" text-anchor="end" font-family="{FONT}" font-size="12" letter-spacing="-0.25" '
         f'font-weight="600" fill="{MUTED}">{esc(c["kicker"])}</text>'
     )
     # 标题（过长时自动缩字号，保证不越过卡片宽度）
@@ -245,7 +245,7 @@ def build_card_group(c, x, y, W, H):
     # 底部细线与链接
     parts.append(f'<rect x="0" y="{H-42}" width="{CW}" height="1" fill="{RULE}"/>')
     parts.append(
-        f'<text x="0" y="{H-18}" font-family="{FONT}" font-size="12" font-weight="600" letter-spacing="-1" '
+        f'<text x="0" y="{H-18}" font-family="{FONT}" font-size="12" font-weight="600" letter-spacing="-0.25" '
         f'fill="{RED}">VIEW DETAILS →</text>'
     )
 
@@ -272,7 +272,7 @@ def build_profile(avatar_img):
     y = 220
     for t in meta:
         meta_svg.append(
-            f'<text x="{M}" y="{y}" font-family="{FONT}" font-size="14" font-weight="500" letter-spacing="-1" '
+            f'<text x="{M}" y="{y}" font-family="{FONT}" font-size="14" font-weight="500" letter-spacing="-0.25" '
             f'fill="{MUTED}">{esc(t)}</text>'
         )
         y += 21
@@ -291,12 +291,12 @@ def build_profile(avatar_img):
 
   <!-- 页眉 -->
   <rect x="{M}" y="32" width="8" height="8" fill="{INK}"/>
-  <text x="{M+24}" y="41" font-family="{FONT}" font-size="11" font-weight="600" letter-spacing="-1" fill="{INK}">PORTFOLIO — 1157559639@qq.com</text>
-  <text x="{M-6}" y="132" font-family="{FONT}" font-size="96" font-weight="700" letter-spacing="-1" fill="{INK}">HiKLPA<tspan fill="{RED}">.</tspan></text>
+  <text x="{M+24}" y="41" font-family="{FONT}" font-size="11" font-weight="600" letter-spacing="-0.25" fill="{INK}">PORTFOLIO — 1157559639@qq.com</text>
+  <text x="{M-6}" y="132" font-family="{FONT}" font-size="96" font-weight="700" letter-spacing="-0.25" fill="{INK}">HiKLPA<tspan fill="{RED}">.</tspan></text>
   <!-- i 上方的点染红：用裁剪区只覆盖圆点所在高度 -->
   <clipPath id="i-dot"><rect x="{M-6+measure('H',96)-2:.2f}" y="60" width="28" height="20"/></clipPath>
-  <text x="{M-6}" y="132" font-family="{FONT}" font-size="96" font-weight="700" letter-spacing="-1" fill="{RED}" clip-path="url(#i-dot)">HiKLPA</text>
-  <text x="{M}" y="{ay+AV}" font-family="{FONT}" font-size="18" font-weight="600" letter-spacing="-1" fill="{INK}">AI Product Manager &amp; Full-stack Developer</text>
+  <text x="{M-6}" y="132" font-family="{FONT}" font-size="96" font-weight="700" letter-spacing="-0.25" fill="{RED}" clip-path="url(#i-dot)">HiKLPA</text>
+  <text x="{M}" y="{ay+AV}" font-family="{FONT}" font-size="18" font-weight="600" letter-spacing="-0.25" fill="{INK}">AI Product Manager &amp; Full-stack Developer</text>
   {chr(10).join("  " + s for s in meta_svg).strip()}
   <image x="{ax}" y="{ay}" width="{AV}" height="{AV}" href="data:image/png;base64,{b64}" preserveAspectRatio="xMidYMid slice"/>
 
@@ -304,7 +304,7 @@ def build_profile(avatar_img):
 
   <!-- 分隔线与栏目 -->
   <rect x="{M}" y="{C-64}" width="{W - M*2}" height="1" fill="{INK}"/>
-  <text x="{M}" y="{C-40}" font-family="{FONT}" font-size="14" font-weight="700" letter-spacing="-1" fill="{INK}">SELECTED PROJECTS</text>
+  <text x="{M}" y="{C-40}" font-family="{FONT}" font-size="14" font-weight="700" letter-spacing="-0.25" fill="{INK}">SELECTED PROJECTS</text>
 </svg>
 '''
     path = os.path.join(ASSETS, "profile.svg")
