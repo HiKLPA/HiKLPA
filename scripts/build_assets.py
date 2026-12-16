@@ -315,7 +315,7 @@ def build_profile(avatar_img):
     ay = 32
 
     CH = 242
-    HEAD_H = 676                 # 页眉图高度（含 32px 栏目带）
+    HEAD_H = 816                 # 页眉图高度（含 32px 栏目带）
     C = HEAD_H                   # 卡片内容顶部（页面坐标）
 
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{HEAD_H}" viewBox="0 0 {W} {HEAD_H}" role="img" aria-label="HiKLPA — AI Product Manager">
