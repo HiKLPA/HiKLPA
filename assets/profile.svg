@@ -21,10 +21,6 @@
   <rect x="32" y="266" width="752" height="1.5" fill="#181818"/>
   <text x="32" y="302" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="700" fill="#181818">SELECTED PROJECTS</text>
 
-  <!-- 网格分隔线 -->
-  <rect x="408" y="616" width="1" height="576" fill="#E8E8E8"/>
-  <rect x="32" y="904" width="752" height="1" fill="#E8E8E8"/>
-
   <g transform="translate(32,616)">
     <a href="https://github.com/HiKLPA/PrimebotX" target="_blank">
     <rect x="0" y="0" width="360" height="1.5" fill="#181818"/>

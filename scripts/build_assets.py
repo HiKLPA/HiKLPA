@@ -323,10 +323,6 @@ def build_profile(avatar_img):
   <rect x="{M}" y="266" width="{W - M*2}" height="1.5" fill="{INK}"/>
   <text x="{M}" y="302" font-family="{FONT}" font-size="14" font-weight="700" fill="{INK}">SELECTED PROJECTS</text>
 
-  <!-- 网格分隔线 -->
-  <rect x="{div_x}" y="{top}" width="1" height="{grid_bottom - top}" fill="{RULE}"/>
-  <rect x="{M}" y="{div_y}" width="{W - M*2}" height="1" fill="{RULE}"/>
-
 {chr(10).join(cards)}
 </svg>
 '''
