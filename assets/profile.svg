@@ -9,10 +9,10 @@
 
   <!-- 页眉 -->
   <rect x="32" y="32" width="13" height="13" fill="#222222"/>
-  <text x="26" y="130.4" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="96" font-weight="700" letter-spacing="-0.25" fill="#222222">HiKLPA<tspan fill="#D82E2F">.</tspan></text>
+  <text x="26" y="130.4" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="96" font-weight="700" letter-spacing="-0.25" fill="#222222">HiKLPA<tspan fill="#A93226">.</tspan></text>
   <!-- i 上方的点染红：用裁剪区只覆盖圆点所在高度 -->
   <clipPath id="i-dot"><rect x="84.29" y="60" width="28" height="20"/></clipPath>
-  <text x="26" y="130.4" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="96" font-weight="700" letter-spacing="-0.25" fill="#D82E2F" clip-path="url(#i-dot)">HiKLPA</text>
+  <text x="26" y="130.4" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="96" font-weight="700" letter-spacing="-0.25" fill="#A93226" clip-path="url(#i-dot)">HiKLPA</text>
   <text x="32" y="160" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="600" letter-spacing="-0.25" fill="#222222">AI Product Manager &amp; Full-stack Developer</text>
   <text x="32" y="220" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" letter-spacing="-0.25" fill="#717171">Sun Yat-sen University · Software Engineering</text>
   <text x="32" y="241" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" letter-spacing="-0.25" fill="#717171">Focus on AI product design and LLM interaction.</text>
@@ -26,7 +26,7 @@
   <text x="32" y="804" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="700" letter-spacing="-0.25" fill="#222222">SELECTED PROJECTS</text>
   <!-- 栏目行右端四个圆点：红 + 黑×3 -->
   <circle cx="732" cy="799" r="4" fill="#222222"/>
-  <circle cx="748" cy="799" r="4" fill="#D82E2F"/>
+  <circle cx="748" cy="799" r="4" fill="#A93226"/>
   <circle cx="764" cy="799" r="4" fill="#222222"/>
   <circle cx="780" cy="799" r="4" fill="#222222"/>
 </svg>

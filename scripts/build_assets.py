@@ -31,7 +31,7 @@ INK = "#222222"
 BODY = "#2D2D2D"
 MUTED = "#717171"
 RULE = "#E0E0E0"
-RED = "#D82E2F"
+RED = "#A93226"
 BG = "#F5F5F5"
 
 # 版式常量
