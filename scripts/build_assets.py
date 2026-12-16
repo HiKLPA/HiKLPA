@@ -34,6 +34,13 @@ RULE = "#E8E8E8"
 RED = "#D82E2F"
 BG = "#F5F5F5"
 
+# 版式常量
+CW = 360          # 卡片内容宽 (816 - 32*2 - 32) / 2
+CH = 242          # 卡片内容高
+PAD_SIDE = 16     # 卡片图左右底色留白
+PAD_TOP = 10      # 卡片图上留白
+PAD_BOT = 17      # 卡片图下留白（+ 下一行 PAD_TOP 10 = 行间距 32）
+
 # ---------------------------------------------------------------- 文本宽度估算
 
 CJK = re.compile(r"[\u2e80-\u9fff\uf900-\ufaff\uff00-\uffef\u3000-\u303f]")
@@ -245,15 +252,14 @@ def build_card_group(c, x, y, W, H):
     )
 
     return f'''  <g transform="translate({x},{y})">
-    <a href="{c["href"]}" target="_blank">
-    {chr(10).join("    " + p for p in parts).strip()}
-    </a>
+{chr(10).join("    " + p for p in parts).strip()}
   </g>'''
 
 
 # ---------------------------------------------------------------- 整页
 
 def build_profile(avatar_img):
+    """页眉图（不含卡片），卡片为独立可点击图。"""
     W = 816
     M = 32
     buf = io.BytesIO()
@@ -278,27 +284,13 @@ def build_profile(avatar_img):
     ax = W - M - AV
     ay = 32
 
-    G = 32
-    CW = (W - M * 2 - G) // 2
     CH = 242
-    BOTTOM = 32
-    # 页面比例 2:3（W=816 → H=1224），多余高度留作项目区上方的空白
-    H = W * 3 // 2
-    top = H - BOTTOM - (CH * 2 + G)
-    cards = []
-    for i, c in enumerate(CARDS):
-        col, row = i % 2, i // 2
-        x = M + col * (CW + G)
-        yy = top + row * (CH + G)
-        cards.append(build_card_group(c, x, yy, CW, CH))
+    HEAD_H = 676                 # 页眉图高度
+    C = HEAD_H + PAD_TOP         # 卡片内容顶部（页面坐标）
 
-    div_x = M + CW + G // 2
-    div_y = top + CH + G // 2
-    grid_bottom = top + CH * 2 + G
-
-    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="HiKLPA — AI Product Manager">
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{HEAD_H}" viewBox="0 0 {W} {HEAD_H}" role="img" aria-label="HiKLPA — AI Product Manager">
   {font_css()}
-  <rect x="0" y="0" width="{W}" height="{H}" fill="{BG}"/>
+  <rect x="0" y="0" width="{W}" height="{HEAD_H}" fill="{BG}"/>
 
   <!-- 页眉 -->
   <rect x="{M}" y="32" width="8" height="8" fill="{RED}"/>
@@ -311,13 +303,27 @@ def build_profile(avatar_img):
   <rect x="{M}" y="{ay+AV+32}" width="{W - M*2}" height="1" fill="{INK}"/>
 
   <!-- 分隔线与栏目 -->
-  <rect x="{M}" y="{top-32}" width="{W - M*2}" height="1" fill="{INK}"/>
-  <text x="{M}" y="{top-10}" font-family="{FONT}" font-size="14" font-weight="700" fill="{INK}">SELECTED PROJECTS</text>
-
-{chr(10).join(cards)}
+  <rect x="{M}" y="{C-32}" width="{W - M*2}" height="1" fill="{INK}"/>
+  <text x="{M}" y="{C-12}" font-family="{FONT}" font-size="14" font-weight="700" fill="{INK}">SELECTED PROJECTS</text>
 </svg>
 '''
     path = os.path.join(ASSETS, "profile.svg")
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        f.write(svg)
+    return path
+
+
+def build_card_svg(c):
+    """单张卡片图：392×270，内含 16/10/18 的底色留白，便于 README 拼接。"""
+    w = CW + PAD_SIDE * 2
+    h = CH + PAD_TOP + PAD_BOT
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{esc(c["title"])}">
+  {font_css()}
+  <rect x="0" y="0" width="{w}" height="{h}" fill="{BG}"/>
+{build_card_group(c, PAD_SIDE, PAD_TOP, CW, CH)}
+</svg>
+'''
+    path = os.path.join(ASSETS, "card-%s.svg" % c["no"])
     with open(path, "w", encoding="utf-8", newline="\n") as f:
         f.write(svg)
     return path
@@ -328,6 +334,8 @@ def main():
     av = build_avatar()
     print("avatar:", AVATAR_OUT)
     print("profile:", build_profile(av))
+    for c in CARDS:
+        print("card:", build_card_svg(c))
 
 
 if __name__ == "__main__":
