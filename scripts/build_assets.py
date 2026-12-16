@@ -183,12 +183,12 @@ def build_card_group(c, x, y, W, H):
     # 序号
     parts.append(
         f'<text x="0" y="52" font-family="{FONT}" font-size="48" font-weight="800" '
-        f'letter-spacing="-1" fill="{RED}">{c["no"]}</text>'
+        f'fill="{RED}">{c["no"]}</text>'
     )
     # 英文分类
     parts.append(
         f'<text x="{CW}" y="34" text-anchor="end" font-family="{FONT}" font-size="12" '
-        f'font-weight="600" letter-spacing="1.6" fill="{MUTED}">{esc(c["kicker"])}</text>'
+        f'font-weight="600" fill="{MUTED}">{esc(c["kicker"])}</text>'
     )
     # 标题
     parts.append(
@@ -223,7 +223,7 @@ def build_card_group(c, x, y, W, H):
     parts.append(f'<rect x="0" y="{H-44}" width="{CW}" height="1" fill="{RULE}"/>')
     parts.append(
         f'<text x="0" y="{H-18}" font-family="{FONT}" font-size="12" font-weight="600" '
-        f'letter-spacing="1.2" fill="{RED}">VIEW DETAILS →</text>'
+        f'fill="{RED}">VIEW DETAILS →</text>'
     )
 
     return f'''  <g transform="translate({x},{y})">
@@ -285,15 +285,15 @@ def build_profile(avatar_img):
 
   <!-- 页眉 -->
   <rect x="{M}" y="32" width="10" height="10" fill="{RED}"/>
-  <text x="{M+20}" y="41" font-family="{FONT}" font-size="11" font-weight="600" letter-spacing="2" fill="{INK}">PORTFOLIO — AI PRODUCT MANAGER</text>
-  <text x="{M}" y="132" font-family="{FONT}" font-size="80" font-weight="800" letter-spacing="-2" fill="{INK}">HiKLPA<tspan fill="{RED}">.</tspan></text>
+  <text x="{M+20}" y="41" font-family="{FONT}" font-size="11" font-weight="600" fill="{INK}">PORTFOLIO — AI PRODUCT MANAGER</text>
+  <text x="{M}" y="132" font-family="{FONT}" font-size="80" font-weight="800" fill="{INK}">HiKLPA<tspan fill="{RED}">.</tspan></text>
   <text x="{M}" y="168" font-family="{FONT}" font-size="18" font-weight="600" fill="{INK}">AI Product Manager &amp; Full-stack Developer</text>
   {chr(10).join("  " + s for s in meta_svg).strip()}
   <image x="{ax}" y="{ay}" width="{AV}" height="{AV}" href="data:image/png;base64,{b64}" preserveAspectRatio="xMidYMid slice"/>
 
   <!-- 分隔线与栏目 -->
   <rect x="{M}" y="266" width="{W - M*2}" height="1.5" fill="{INK}"/>
-  <text x="{M}" y="302" font-family="{FONT}" font-size="14" font-weight="700" letter-spacing="2.2" fill="{INK}">SELECTED PROJECTS</text>
+  <text x="{M}" y="302" font-family="{FONT}" font-size="14" font-weight="700" fill="{INK}">SELECTED PROJECTS</text>
 
   <!-- 网格分隔线 -->
   <rect x="{div_x}" y="{top}" width="1" height="{grid_bottom - top}" fill="{RULE}"/>
