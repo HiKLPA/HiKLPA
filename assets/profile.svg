@@ -25,8 +25,8 @@
   <rect x="32" y="580" width="752" height="1.5" fill="#222222"/>
   <text x="32" y="604" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="700" letter-spacing="-0.25" fill="#222222">SELECTED PROJECTS</text>
   <!-- 栏目行右端四个圆点：红 + 黑×3 -->
-  <circle cx="744" cy="599" r="4" fill="#222222"/>
-  <circle cx="756" cy="599" r="4" fill="#D82E2F"/>
-  <circle cx="768" cy="599" r="4" fill="#222222"/>
+  <circle cx="732" cy="599" r="4" fill="#222222"/>
+  <circle cx="748" cy="599" r="4" fill="#D82E2F"/>
+  <circle cx="764" cy="599" r="4" fill="#222222"/>
   <circle cx="780" cy="599" r="4" fill="#222222"/>
 </svg>
