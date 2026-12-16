@@ -245,8 +245,11 @@ def build_card_group(c, x, y, W, H):
     # 底部细线与链接
     parts.append(f'<rect x="0" y="{H-42}" width="{CW}" height="1" fill="{RULE}"/>')
     parts.append(
-        f'<text x="0" y="{H-18}" font-family="{FONT}" font-size="12" font-weight="600" letter-spacing="-0.25" '
-        f'fill="{RED}">VIEW DETAILS →</text>'
+        f'<rect x="-2" y="{H-25}" width="6" height="6" fill="{RED}"/>'
+    )
+    parts.append(
+        f'<text x="12" y="{H-18}" font-family="{FONT}" font-size="12" font-weight="600" letter-spacing="-0.25" '
+        f'fill="{RED}">DETAILS</text>'
     )
 
     return f'''  <g transform="translate({x},{y})">
