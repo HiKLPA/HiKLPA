@@ -37,9 +37,10 @@ BG = "#F5F5F5"
 # 版式常量
 CW = 360          # 卡片内容宽 (816 - 32*2 - 32) / 2
 CH = 242          # 卡片内容高
-PAD_SIDE = 16     # 卡片图左右底色留白
+PAD_GAP = 16      # 卡片图内侧留白（相邻两卡内侧相加 = 列间距 32）
+PAD_EDGE = 32     # 卡片图外侧留白（对齐页面 32 边距）
 PAD_TOP = 10      # 卡片图上留白
-PAD_BOT = 17      # 卡片图下留白（+ 下一行 PAD_TOP 10 = 行间距 32）
+PAD_BOT = 22      # 卡片图下留白（+ 下一行 PAD_TOP 10 = 行间距 32）
 
 # ---------------------------------------------------------------- 文本宽度估算
 
@@ -313,14 +314,16 @@ def build_profile(avatar_img):
     return path
 
 
-def build_card_svg(c):
-    """单张卡片图：392×270，内含 16/10/18 的底色留白，便于 README 拼接。"""
-    w = CW + PAD_SIDE * 2
+def build_card_svg(c, idx):
+    """单张卡片图 408×274：左列左 32 右 16，右列左 16 右 32；上 10、下 22。"""
+    pl = PAD_EDGE if idx % 2 == 0 else PAD_GAP
+    pr = PAD_GAP if idx % 2 == 0 else PAD_EDGE
+    w = CW + pl + pr
     h = CH + PAD_TOP + PAD_BOT
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{esc(c["title"])}">
   {font_css()}
   <rect x="0" y="0" width="{w}" height="{h}" fill="{BG}"/>
-{build_card_group(c, PAD_SIDE, PAD_TOP, CW, CH)}
+{build_card_group(c, pl, PAD_TOP, CW, CH)}
 </svg>
 '''
     path = os.path.join(ASSETS, "card-%s.svg" % c["no"])
@@ -334,8 +337,8 @@ def main():
     av = build_avatar()
     print("avatar:", AVATAR_OUT)
     print("profile:", build_profile(av))
-    for c in CARDS:
-        print("card:", build_card_svg(c))
+    for i, c in enumerate(CARDS):
+        print("card:", build_card_svg(c, i))
 
 
 if __name__ == "__main__":
