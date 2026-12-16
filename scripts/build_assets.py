@@ -205,7 +205,7 @@ def build_card_group(c, x, y, W, H):
     parts = []
 
     # 顶部分隔线
-    parts.append(f'<rect x="0" y="0" width="{CW}" height="1.5" fill="{INK}"/>')
+    parts.append(f'<rect x="0" y="0" width="{CW}" height="1" fill="{INK}"/>')
     # 序号
     parts.append(
         f'<text x="0" y="52" font-family="{FONT}" font-size="48" font-weight="700" '
@@ -319,10 +319,10 @@ def build_profile(avatar_img):
   {chr(10).join("  " + s for s in meta_svg).strip()}
   <image x="{ax}" y="{ay}" width="{AV}" height="{AV}" href="data:image/png;base64,{b64}" preserveAspectRatio="xMidYMid slice"/>
 
-  <rect x="{M}" y="{ay+AV+32}" width="{W - M*2}" height="1.5" fill="{INK}"/>
+  <rect x="{M}" y="{ay+AV+32}" width="{W - M*2}" height="1" fill="{INK}"/>
 
   <!-- 分隔线与栏目 -->
-  <rect x="{M}" y="{top-32}" width="{W - M*2}" height="1.5" fill="{INK}"/>
+  <rect x="{M}" y="{top-32}" width="{W - M*2}" height="1" fill="{INK}"/>
   <text x="{M}" y="{top-10}" font-family="{FONT}" font-size="14" font-weight="700" fill="{INK}">SELECTED PROJECTS</text>
 
 {chr(10).join(cards)}
