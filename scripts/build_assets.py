@@ -267,7 +267,6 @@ def build_profile(avatar_img):
     meta = [
         "Sun Yat-sen University · Software Engineering",
         "Focus on AI product design and LLM interaction.",
-        "1157559639@qq.com",
     ]
     meta_svg = []
     y = 220
@@ -300,6 +299,7 @@ def build_profile(avatar_img):
   <text x="{M}" y="{ay+AV}" font-family="{FONT}" font-size="18" font-weight="600" fill="{INK}">AI Product Manager &amp; Full-stack Developer</text>
   {chr(10).join("  " + s for s in meta_svg).strip()}
   <image x="{ax}" y="{ay}" width="{AV}" height="{AV}" href="data:image/png;base64,{b64}" preserveAspectRatio="xMidYMid slice"/>
+  <text x="{W-M}" y="{ay+AV+18}" text-anchor="end" font-family="{FONT}" font-size="14" font-weight="500" fill="{MUTED}">1157559639@qq.com</text>
 
   <rect x="{M}" y="{ay+AV+32}" width="{W - M*2}" height="1" fill="{INK}"/>
 
