@@ -28,11 +28,11 @@ AVATAR_OUT = os.path.join(ASSETS, "avatar.png")
 FONT = "'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif"
 
 INK = "#222222"
-BODY = "#2D2D2D"
+BODY = "#2C2C2C"
 MUTED = "#717171"
 RULE = "#E0E0E0"
 RED = "#A93226"
-BG = "#F5F5F5"
+BG = "#F0F0F0"
 
 # 版式常量
 CW = 360          # 卡片内容宽 (816 - 32*2 - 32) / 2
