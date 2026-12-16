@@ -213,7 +213,7 @@ def build_card_group(c, x, y, W, H):
     )
     # 英文分类
     parts.append(
-        f'<text x="{CW}" y="34" text-anchor="end" font-family="{FONT}" font-size="12" '
+        f'<text x="{CW}" y="26.4" text-anchor="end" font-family="{FONT}" font-size="12" '
         f'font-weight="600" fill="{MUTED}">{esc(c["kicker"])}</text>'
     )
     # 标题（过长时自动缩字号，保证不越过卡片宽度）
