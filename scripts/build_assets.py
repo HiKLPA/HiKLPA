@@ -282,8 +282,8 @@ def build_profile(avatar_img):
     ay = 32
 
     CH = 242
-    HEAD_H = 612                 # 页眉图高度
-    C = HEAD_H + PAD             # 卡片内容顶部（页面坐标）
+    HEAD_H = 644                 # 页眉图高度（含 32px 栏目带）
+    C = HEAD_H                   # 卡片内容顶部（页面坐标）
 
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{HEAD_H}" viewBox="0 0 {W} {HEAD_H}" role="img" aria-label="HiKLPA — AI Product Manager">
   {font_css()}
@@ -319,13 +319,16 @@ def build_profile(avatar_img):
 
 
 def build_card_svg(c, idx):
-    """单张卡片图 408×306：四周统一 32 内边距，与页眉图一致。"""
+    """单张卡片图 408 宽：左右 32 内边距；首行上留白 0（栏目带已在页眉图内），
+    其余上下均 32，拼合后视觉间距一致且整页仍为 816×1224。"""
+    pt = 0 if idx < 2 else PAD
+    pb = PAD
     w = CW + PAD * 2
-    h = CH + PAD * 2
+    h = CH + pt + pb
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{esc(c["title"])}">
   {font_css()}
   <rect x="0" y="0" width="{w}" height="{h}" fill="{BG}"/>
-{build_card_group(c, PAD, PAD, CW, CH)}
+{build_card_group(c, PAD, pt, CW, CH)}
 </svg>
 '''
     path = os.path.join(ASSETS, "card-%s.svg" % c["no"])
