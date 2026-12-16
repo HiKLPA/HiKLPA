@@ -27,9 +27,9 @@ AVATAR_OUT = os.path.join(ASSETS, "avatar.png")
 
 FONT = "'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif"
 
-INK = "#181818"
+INK = "#222222"
 BODY = "#2D2D2D"
-MUTED = "#555555"
+MUTED = "#717171"
 RULE = "#E8E8E8"
 RED = "#D82E2F"
 BG = "#F5F5F5"
