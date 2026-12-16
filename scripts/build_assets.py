@@ -30,7 +30,7 @@ FONT = "'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'P
 INK = "#222222"
 BODY = "#2D2D2D"
 MUTED = "#717171"
-RULE = "#E8E8E8"
+RULE = "#E0E0E0"
 RED = "#D82E2F"
 BG = "#F5F5F5"
 
