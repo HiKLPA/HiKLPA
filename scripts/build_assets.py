@@ -113,8 +113,8 @@ def build_banner(avatar_img):
     lines = [
         "AI Product Manager & Full-stack Developer",
         "Sun Yat-sen University · Software Engineering",
-        "Focus on AI product design, LLM interaction and traffic simulation.",
-        "xiayj7@mail2.sysu.edu.cn",
+        "Focus on AI product design and LLM interaction.",
+        "1157559639@qq.com",
     ]
     intro = []
     y = 262
