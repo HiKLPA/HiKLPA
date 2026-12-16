@@ -35,12 +35,9 @@ RED = "#D82E2F"
 BG = "#F5F5F5"
 
 # 版式常量
-CW = 360          # 卡片内容宽 (816 - 32*2 - 32) / 2
+CW = 344          # 卡片内容宽 (408 - 32*2)
 CH = 242          # 卡片内容高
-PAD_GAP = 16      # 卡片图内侧留白（相邻两卡内侧相加 = 列间距 32）
-PAD_EDGE = 32     # 卡片图外侧留白（对齐页面 32 边距）
-PAD_TOP = 10      # 卡片图上留白
-PAD_BOT = 22      # 卡片图下留白（+ 下一行 PAD_TOP 10 = 行间距 32）
+PAD = 32          # 卡片图四周统一内边距
 
 # ---------------------------------------------------------------- 文本宽度估算
 
@@ -239,7 +236,7 @@ def build_card_group(c, x, y, W, H):
     )
     # 描述
     dy = 140
-    for ln in wrap(c["desc"], 12, CW - 8)[:3]:
+    for ln in wrap(c["desc"], 12, CW - 4)[:3]:
         parts.append(
             f'<text x="0" y="{dy}" font-family="{FONT}" font-size="12" font-weight="500" '
             f'fill="{BODY}">{esc(ln)}</text>'
@@ -286,8 +283,8 @@ def build_profile(avatar_img):
     ay = 32
 
     CH = 242
-    HEAD_H = 676                 # 页眉图高度
-    C = HEAD_H + PAD_TOP         # 卡片内容顶部（页面坐标）
+    HEAD_H = 612                 # 页眉图高度
+    C = HEAD_H + PAD             # 卡片内容顶部（页面坐标）
 
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{HEAD_H}" viewBox="0 0 {W} {HEAD_H}" role="img" aria-label="HiKLPA — AI Product Manager">
   {font_css()}
@@ -304,8 +301,8 @@ def build_profile(avatar_img):
   <rect x="{M}" y="{ay+AV+32}" width="{W - M*2}" height="1" fill="{INK}"/>
 
   <!-- 分隔线与栏目 -->
-  <rect x="{M}" y="{C-32}" width="{W - M*2}" height="1" fill="{INK}"/>
-  <text x="{M}" y="{C-12}" font-family="{FONT}" font-size="14" font-weight="700" fill="{INK}">SELECTED PROJECTS</text>
+  <rect x="{M}" y="{C-64}" width="{W - M*2}" height="1" fill="{INK}"/>
+  <text x="{M}" y="{C-40}" font-family="{FONT}" font-size="14" font-weight="700" fill="{INK}">SELECTED PROJECTS</text>
 </svg>
 '''
     path = os.path.join(ASSETS, "profile.svg")
@@ -315,15 +312,13 @@ def build_profile(avatar_img):
 
 
 def build_card_svg(c, idx):
-    """单张卡片图 408×274：左列左 32 右 16，右列左 16 右 32；上 10、下 22。"""
-    pl = PAD_EDGE if idx % 2 == 0 else PAD_GAP
-    pr = PAD_GAP if idx % 2 == 0 else PAD_EDGE
-    w = CW + pl + pr
-    h = CH + PAD_TOP + PAD_BOT
+    """单张卡片图 408×306：四周统一 32 内边距，与页眉图一致。"""
+    w = CW + PAD * 2
+    h = CH + PAD * 2
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{esc(c["title"])}">
   {font_css()}
   <rect x="0" y="0" width="{w}" height="{h}" fill="{BG}"/>
-{build_card_group(c, pl, PAD_TOP, CW, CH)}
+{build_card_group(c, PAD, PAD, CW, CH)}
 </svg>
 '''
     path = os.path.join(ASSETS, "card-%s.svg" % c["no"])
