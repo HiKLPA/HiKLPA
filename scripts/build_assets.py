@@ -331,12 +331,12 @@ def build_profile(avatar_img):
   <text x="{M}" y="{ay+AV}" font-family="{FONT}" font-size="18" font-weight="600" letter-spacing="-0.25" fill="{INK}">AI Product Manager &amp; Full-stack Developer</text>
   {chr(10).join("  " + s for s in meta_svg).strip()}
   <image x="{ax}" y="{ay}" width="{AV}" height="{AV}" href="data:image/png;base64,{b64}" preserveAspectRatio="xMidYMid slice"/>
-  <rect x="{W-M-192+0.75}" y="{ay+0.75}" width="190.5" height="{AV-1.5}" fill="none" stroke="{INK}" stroke-width="1.5"/>
+  <rect x="{W-M-192+0.5}" y="{ay+0.5}" width="191" height="{AV-1}" fill="none" stroke="{INK}" stroke-width="1"/>
 
-  <rect x="{M}" y="{ay+AV+32}" width="{W - M*2}" height="1.5" fill="{INK}"/>
+  <rect x="{M}" y="{ay+AV+32}" width="{W - M*2}" height="1" fill="{INK}"/>
 
   <!-- 分隔线与栏目 -->
-  <rect x="{M}" y="{C-32}" width="{W - M*2}" height="1.5" fill="{INK}"/>
+  <rect x="{M}" y="{C-32}" width="{W - M*2}" height="1" fill="{INK}"/>
   <text x="{M}" y="{C-12}" font-family="{FONT}" font-size="14" font-weight="700" letter-spacing="-0.25" fill="{INK}">SELECTED PROJECTS</text>
   <!-- 栏目行右端四个圆点：红 + 黑×3 -->
   <circle cx="{W-M-52}" cy="{C-17}" r="4" fill="{INK}"/>
