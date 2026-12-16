@@ -28,7 +28,7 @@ FONT = "'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'P
 
 INK = "#181818"
 BODY = "#2D2D2D"
-MUTED = "#E8E8E8"
+MUTED = "#555555"
 RULE = "#E8E8E8"
 RED = "#D82E2F"
 BG = "#F5F5F5"
