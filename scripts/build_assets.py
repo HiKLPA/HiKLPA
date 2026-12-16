@@ -331,7 +331,7 @@ def build_profile(avatar_img):
   <text x="{M}" y="{ay+AV}" font-family="{FONT}" font-size="18" font-weight="600" letter-spacing="-0.25" fill="{INK}">AI Product Manager &amp; Full-stack Developer</text>
   {chr(10).join("  " + s for s in meta_svg).strip()}
   <image x="{ax}" y="{ay}" width="{AV}" height="{AV}" href="data:image/png;base64,{b64}" preserveAspectRatio="xMidYMid slice"/>
-  <rect x="{W-M-204+0.75}" y="{ay+0.75}" width="202.5" height="{AV-1.5}" fill="none" stroke="{INK}" stroke-width="1.5"/>
+  <rect x="{W-M-192+0.75}" y="{ay+0.75}" width="190.5" height="{AV-1.5}" fill="none" stroke="{INK}" stroke-width="1.5"/>
 
   <rect x="{M}" y="{ay+AV+32}" width="{W - M*2}" height="1.5" fill="{INK}"/>
 
