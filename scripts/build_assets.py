@@ -182,17 +182,17 @@ def build_card_group(c, x, y, W, H):
     parts.append(f'<rect x="0" y="0" width="{CW}" height="1.5" fill="{INK}"/>')
     # 序号
     parts.append(
-        f'<text x="0" y="52" font-family="{FONT}" font-size="42" font-weight="800" '
+        f'<text x="0" y="52" font-family="{FONT}" font-size="48" font-weight="800" '
         f'letter-spacing="-1" fill="{RED}">{c["no"]}</text>'
     )
     # 英文分类
     parts.append(
-        f'<text x="{CW}" y="34" text-anchor="end" font-family="{FONT}" font-size="10" '
+        f'<text x="{CW}" y="34" text-anchor="end" font-family="{FONT}" font-size="12" '
         f'font-weight="600" letter-spacing="1.6" fill="{MUTED}">{esc(c["kicker"])}</text>'
     )
     # 标题
     parts.append(
-        f'<text x="0" y="96" font-family="{FONT}" font-size="18" font-weight="700" '
+        f'<text x="0" y="96" font-family="{FONT}" font-size="20" font-weight="700" '
         f'fill="{INK}">{esc(c["title"])}</text>'
     )
     # 副标题
@@ -202,9 +202,9 @@ def build_card_group(c, x, y, W, H):
     )
     # 描述
     dy = 144
-    for ln in wrap(c["desc"], 12.5, CW - 8)[:3]:
+    for ln in wrap(c["desc"], 12, CW - 8)[:3]:
         parts.append(
-            f'<text x="0" y="{dy}" font-family="{FONT}" font-size="12.5" font-weight="400" '
+            f'<text x="0" y="{dy}" font-family="{FONT}" font-size="12" font-weight="400" '
             f'fill="{BODY}">{esc(ln)}</text>'
         )
         dy += 18.5
@@ -216,13 +216,13 @@ def build_card_group(c, x, y, W, H):
             spans.append(f'<tspan fill="{RED}"> / </tspan>')
         spans.append(f'<tspan>{esc(t)}</tspan>')
     parts.append(
-        f'<text x="0" y="{tag_y}" font-family="{FONT}" font-size="11" font-weight="500" '
+        f'<text x="0" y="{tag_y}" font-family="{FONT}" font-size="12" font-weight="500" '
         f'fill="{BODY}">{"".join(spans)}</text>'
     )
     # 底部细线与链接
     parts.append(f'<rect x="0" y="{H-44}" width="{CW}" height="1" fill="{RULE}"/>')
     parts.append(
-        f'<text x="0" y="{H-18}" font-family="{FONT}" font-size="11" font-weight="600" '
+        f'<text x="0" y="{H-18}" font-family="{FONT}" font-size="12" font-weight="600" '
         f'letter-spacing="1.2" fill="{RED}">VIEW DETAILS →</text>'
     )
 
@@ -251,7 +251,7 @@ def build_profile(avatar_img):
     y = 196
     for t in meta:
         meta_svg.append(
-            f'<text x="{M}" y="{y}" font-family="{FONT}" font-size="13" font-weight="400" '
+            f'<text x="{M}" y="{y}" font-family="{FONT}" font-size="14" font-weight="400" '
             f'fill="{MUTED}">{esc(t)}</text>'
         )
         y += 21
@@ -284,14 +284,14 @@ def build_profile(avatar_img):
   <!-- 页眉 -->
   <rect x="{M}" y="40" width="10" height="10" fill="{RED}"/>
   <text x="{M+20}" y="49" font-family="{FONT}" font-size="11" font-weight="600" letter-spacing="2" fill="{INK}">PORTFOLIO — AI PRODUCT MANAGER</text>
-  <text x="{M}" y="132" font-family="{FONT}" font-size="78" font-weight="800" letter-spacing="-2" fill="{INK}">HiKLPA<tspan fill="{RED}">.</tspan></text>
-  <text x="{M}" y="168" font-family="{FONT}" font-size="19" font-weight="600" fill="{INK}">AI Product Manager &amp; Full-stack Developer</text>
+  <text x="{M}" y="132" font-family="{FONT}" font-size="80" font-weight="800" letter-spacing="-2" fill="{INK}">HiKLPA<tspan fill="{RED}">.</tspan></text>
+  <text x="{M}" y="168" font-family="{FONT}" font-size="18" font-weight="600" fill="{INK}">AI Product Manager &amp; Full-stack Developer</text>
   {chr(10).join("  " + s for s in meta_svg).strip()}
   <image x="{ax}" y="{ay}" width="{AV}" height="{AV}" href="data:image/png;base64,{b64}" preserveAspectRatio="xMidYMid slice"/>
 
   <!-- 分隔线与栏目 -->
   <rect x="{M}" y="266" width="{W - M*2}" height="1.5" fill="{INK}"/>
-  <text x="{M}" y="302" font-family="{FONT}" font-size="13" font-weight="700" letter-spacing="2.2" fill="{INK}">SELECTED PROJECTS</text>
+  <text x="{M}" y="302" font-family="{FONT}" font-size="14" font-weight="700" letter-spacing="2.2" fill="{INK}">SELECTED PROJECTS</text>
   <text x="{W-M}" y="302" text-anchor="end" font-family="{FONT}" font-size="11" font-weight="500" letter-spacing="1.4" fill="{MUTED}">01 — 04</text>
 
   <!-- 网格分隔线 -->
