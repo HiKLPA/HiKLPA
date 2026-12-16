@@ -254,6 +254,39 @@ def build_card_group(c, x, y, W, H):
   </g>'''
 
 
+# ---------------------------------------------------------------- 页眉小字（转路径，保证高度精确）
+
+def header_path(text, cap_px=13, x_left=67, baseline=45, ls=0.25):
+    """把页眉文字转成矢量路径：大写高度精确等于 cap_px（默认 13px，与左侧方块同高）。"""
+    from fontTools.pens.svgPathPen import SVGPathPen
+    from fontTools.pens.boundsPen import BoundsPen
+    f = TTFont(os.path.join(FONTS, "Barlow-500.woff2"))
+    upem = f["head"].unitsPerEm
+    cmap = f.getBestCmap()
+    gs = f.getGlyphSet()
+    bp = BoundsPen(gs)
+    gs[cmap[ord("P")]].draw(bp)
+    cap_units = bp.bounds[3]
+    lsb = bp.bounds[0]
+    sc = cap_px / cap_units
+    x0 = x_left - lsb * sc
+    x = 0.0
+    parts = []
+    for ch in text:
+        g = cmap.get(ord(ch))
+        if g is None:
+            continue
+        pen = SVGPathPen(gs)
+        gs[g].draw(pen)
+        d = pen.getCommands()
+        if d:
+            parts.append(f'<path transform="translate({x:.1f},0)" d="{d}"/>')
+        x += f["hmtx"][g][0] - ls / sc
+    body = "\n    ".join(parts)
+    return (f'<g transform="translate({x0:.3f},{baseline}) scale({sc:.6f},{-sc:.6f})" fill="{{MUTED}}">\n'
+            f'    {body}\n  </g>')
+
+
 # ---------------------------------------------------------------- 整页
 
 def build_profile(avatar_img):
@@ -291,7 +324,7 @@ def build_profile(avatar_img):
 
   <!-- 页眉 -->
   <rect x="{M}" y="32" width="13" height="13" fill="{INK}"/>
-  <text x="{M+34}" y="41" font-family="{FONT}" font-size="14" font-weight="500" letter-spacing="-0.25" fill="{MUTED}">PORTFOLIO — 1157559639@qq.com</text>
+  {header_path("PORTFOLIO — 1157559639@qq.com")}
   <text x="{M-6}" y="130.4" font-family="{FONT}" font-size="96" font-weight="700" letter-spacing="-0.25" fill="{INK}">HiKLPA<tspan fill="{RED}">.</tspan></text>
   <!-- i 上方的点染红：用裁剪区只覆盖圆点所在高度 -->
   <clipPath id="i-dot"><rect x="{M-6+measure('H',96)-2:.2f}" y="60" width="28" height="20"/></clipPath>
