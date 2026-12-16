@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="344" viewBox="0 0 400 344" role="img" aria-label="PrimebotX 人机 AI 交互控制台">
+  <defs>
+    <clipPath id="card"><rect x="0.5" y="0.5" width="399" height="343" rx="14"/></clipPath>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect x="0" y="0" width="400" height="344" fill="#161b22"/>
+    <rect x="0" y="0" width="400" height="108" fill="url(#g)"/>
+    <circle cx="356" cy="10" r="72" fill="#ffffff" fill-opacity="0.07"/>
+    <circle cx="382" cy="92" r="40" fill="#ffffff" fill-opacity="0.08"/>
+    <text x="374" y="86" text-anchor="end" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="74" font-weight="800" fill="#ffffff" fill-opacity="0.18">01</text>
+    <text x="26" y="88" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#ffffff" fill-opacity="0.95">ROBOTICS · AI INTERACTION</text>
+  </g>
+  <rect x="0.5" y="0.5" width="399" height="343" rx="14" fill="none" stroke="#30363d"/>
+  <text x="26" y="140" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">PrimebotX 人机 AI 交互控制台</text>
+  <text x="26" y="162" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="12.5" fill="#8b949e">校企合作科研 · 二次开发与软硬件交互设计</text>
+  <text x="26" y="186" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="13" fill="#8b949e">为启元机器人定制商业化场景的 AI 增值服务，围绕导览与</text>
+  <text x="26" y="205" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="13" fill="#8b949e">学习场景搭建交互路径，输出需求池与技术选型，交付可调</text>
+  <text x="26" y="224" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="13" fill="#8b949e">试 MVP。</text>
+  <rect x="26.0" y="242.0" width="66.0" height="22" rx="6" fill="#1f6feb" fill-opacity="0.18"/><text x="36.0" y="257.0" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11.5" fill="#79c0ff">需求分析</text>
+  <rect x="99.0" y="242.0" width="66.0" height="22" rx="6" fill="#1f6feb" fill-opacity="0.18"/><text x="109.0" y="257.0" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11.5" fill="#79c0ff">交互设计</text>
+  <rect x="172.0" y="242.0" width="68.5" height="22" rx="6" fill="#1f6feb" fill-opacity="0.18"/><text x="182.0" y="257.0" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11.5" fill="#79c0ff">LLM 约束</text>
+  <rect x="247.5" y="242.0" width="42.1" height="22" rx="6" fill="#1f6feb" fill-opacity="0.18"/><text x="257.5" y="257.0" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11.5" fill="#79c0ff">MVP</text>
+  <text x="26" y="324" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="13" font-weight="600" fill="#58a6ff">View Details →</text>
+</svg>

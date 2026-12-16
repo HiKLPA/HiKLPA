@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="344" viewBox="0 0 400 344" role="img" aria-label="车路云 AI 交通动态管控平台">
+  <defs>
+    <clipPath id="card"><rect x="0.5" y="0.5" width="399" height="343" rx="14"/></clipPath>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d9488"/>
+      <stop offset="100%" stop-color="#4ade80"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect x="0" y="0" width="400" height="344" fill="#161b22"/>
+    <rect x="0" y="0" width="400" height="108" fill="url(#g)"/>
+    <circle cx="356" cy="10" r="72" fill="#ffffff" fill-opacity="0.07"/>
+    <circle cx="382" cy="92" r="40" fill="#ffffff" fill-opacity="0.08"/>
+    <text x="374" y="86" text-anchor="end" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="74" font-weight="800" fill="#ffffff" fill-opacity="0.18">02</text>
+    <text x="26" y="88" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#ffffff" fill-opacity="0.95">TRAFFIC · SIMULATION</text>
+  </g>
+  <rect x="0.5" y="0.5" width="399" height="343" rx="14" fill="none" stroke="#30363d"/>
+  <text x="26" y="140" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">车路云 AI 交通动态管控平台</text>
+  <text x="26" y="162" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="12.5" fill="#8b949e">竞赛项目 · toB / toG 交管调控仿真平台</text>
+  <text x="26" y="186" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="13" fill="#8b949e">以 AI 大模型完成方案落地前的策略演算，结合官方文档梳</text>
+  <text x="26" y="205" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="13" fill="#8b949e">理竞品与差异化定位，产出需求池、优先级与验收口径。</text>
+  <rect x="26.0" y="223.0" width="66.0" height="22" rx="6" fill="#1f6feb" fill-opacity="0.18"/><text x="36.0" y="238.0" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11.5" fill="#79c0ff">需求定义</text>
+  <rect x="99.0" y="223.0" width="66.0" height="22" rx="6" fill="#1f6feb" fill-opacity="0.18"/><text x="109.0" y="238.0" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11.5" fill="#79c0ff">竞品分析</text>
+  <rect x="172.0" y="223.0" width="66.0" height="22" rx="6" fill="#1f6feb" fill-opacity="0.18"/><text x="182.0" y="238.0" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11.5" fill="#79c0ff">护栏设计</text>
+  <rect x="245.0" y="223.0" width="66.0" height="22" rx="6" fill="#1f6feb" fill-opacity="0.18"/><text x="255.0" y="238.0" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="11.5" fill="#79c0ff">验收口径</text>
+  <text x="26" y="324" font-family="'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif" font-size="13" font-weight="600" fill="#58a6ff">View Details →</text>
+</svg>
