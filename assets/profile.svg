@@ -20,67 +20,67 @@
   <rect x="32" y="192" width="752" height="1" fill="#181818"/>
 
   <!-- 分隔线与栏目 -->
-  <rect x="32" y="584" width="752" height="1" fill="#181818"/>
-  <text x="32" y="606" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="700" fill="#181818">SELECTED PROJECTS</text>
+  <rect x="32" y="608" width="752" height="1" fill="#181818"/>
+  <text x="32" y="630" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="700" fill="#181818">SELECTED PROJECTS</text>
 
-  <g transform="translate(32,616)">
+  <g transform="translate(32,640)">
     <a href="https://github.com/HiKLPA/PrimebotX" target="_blank">
     <rect x="0" y="0" width="360" height="1" fill="#181818"/>
     <text x="0" y="52" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="48" font-weight="700" fill="#D82E2F">01</text>
     <text x="360" y="34" text-anchor="end" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#555555">ROBOTICS · AI INTERACTION</text>
-    <text x="0" y="96" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#181818">PrimebotX 机器人智能情感交互平台</text>
-    <text x="0" y="118" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#555555">AI Native | 需求分析与软硬件交互设计</text>
-    <text x="0" y="144" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2D2D2D">校企合作科研项目，为提高特定商业化场景中人机交互的情感支</text>
-    <text x="0" y="162.5" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2D2D2D">持、对话仿真与动态感知水平，定制以启元机器人为硬件载体的</text>
-    <text x="0" y="181.0" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2D2D2D">AI 虚拟增值服务及交互平台</text>
-    <text x="0" y="210" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2D2D2D"><tspan>需求调研与分析</tspan><tspan fill="#D82E2F"> / </tspan><tspan>交互设计</tspan><tspan fill="#D82E2F"> / </tspan><tspan>LLM 约束</tspan></text>
-    <rect x="0" y="228" width="360" height="1" fill="#E8E8E8"/>
-    <text x="0" y="254" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#D82E2F">VIEW DETAILS →</text>
+    <text x="0" y="84" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#181818">PrimebotX 机器人智能情感交互平台</text>
+    <text x="0" y="108" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#555555">AI Native | 需求分析与软硬件交互设计</text>
+    <text x="0" y="140" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2D2D2D">校企合作科研项目，为提高特定商业化场景中人机交互的情感支</text>
+    <text x="0" y="158" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2D2D2D">持、对话仿真与动态感知水平，定制以启元机器人为硬件载体的</text>
+    <text x="0" y="176" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2D2D2D">AI 虚拟增值服务及交互平台</text>
+    <text x="0" y="200" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2D2D2D"><tspan>需求调研与分析</tspan><tspan fill="#D82E2F"> / </tspan><tspan>交互设计</tspan><tspan fill="#D82E2F"> / </tspan><tspan>LLM 约束</tspan></text>
+    <rect x="0" y="218" width="360" height="1" fill="#E8E8E8"/>
+    <text x="0" y="242" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#D82E2F">VIEW DETAILS →</text>
     </a>
   </g>
-  <g transform="translate(424,616)">
+  <g transform="translate(424,640)">
     <a href="https://github.com/HiKLPA/Dynamic_Traffic" target="_blank">
     <rect x="0" y="0" width="360" height="1" fill="#181818"/>
     <text x="0" y="52" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="48" font-weight="700" fill="#D82E2F">02</text>
     <text x="360" y="34" text-anchor="end" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#555555">TRAFFIC · SIMULATION</text>
-    <text x="0" y="96" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#181818">车路云 AI 交通动态管控平台</text>
-    <text x="0" y="118" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#555555">AI Native | 需求分析与 AI 功能设计</text>
-    <text x="0" y="144" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2D2D2D">响应国家“人工智能+交通运输”相关政策，打造 toB / toG 的交通</text>
-    <text x="0" y="162.5" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2D2D2D">管控方案验证平台，主要通过 AI 为企业与交管部门提供多维度校</text>
-    <text x="0" y="181.0" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2D2D2D">验策略与高仿真参考结论</text>
-    <text x="0" y="210" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2D2D2D"><tspan>需求调研与分析</tspan><tspan fill="#D82E2F"> / </tspan><tspan>竞品分析</tspan><tspan fill="#D82E2F"> / </tspan><tspan>LLM 约束</tspan></text>
-    <rect x="0" y="228" width="360" height="1" fill="#E8E8E8"/>
-    <text x="0" y="254" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#D82E2F">VIEW DETAILS →</text>
+    <text x="0" y="84" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#181818">车路云 AI 交通动态管控平台</text>
+    <text x="0" y="108" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#555555">AI Native | 需求分析与 AI 功能设计</text>
+    <text x="0" y="140" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2D2D2D">响应国家“人工智能+交通运输”相关政策，打造 toB / toG 的交通</text>
+    <text x="0" y="158" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2D2D2D">管控方案验证平台，主要通过 AI 为企业与交管部门提供多维度校</text>
+    <text x="0" y="176" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2D2D2D">验策略与高仿真参考结论</text>
+    <text x="0" y="200" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2D2D2D"><tspan>需求调研与分析</tspan><tspan fill="#D82E2F"> / </tspan><tspan>竞品分析</tspan><tspan fill="#D82E2F"> / </tspan><tspan>LLM 约束</tspan></text>
+    <rect x="0" y="218" width="360" height="1" fill="#E8E8E8"/>
+    <text x="0" y="242" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#D82E2F">VIEW DETAILS →</text>
     </a>
   </g>
-  <g transform="translate(32,920)">
+  <g transform="translate(32,932)">
     <a href="https://github.com/HiKLPA/Wordbout" target="_blank">
     <rect x="0" y="0" width="360" height="1" fill="#181818"/>
     <text x="0" y="52" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="48" font-weight="700" fill="#D82E2F">03</text>
     <text x="360" y="34" text-anchor="end" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#555555">EDTECH · FULL-STACK</text>
-    <text x="0" y="96" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#181818">Wordbout 外语学习软件</text>
-    <text x="0" y="118" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#555555">AI-Enabled | 独立全栈开发</text>
-    <text x="0" y="144" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2D2D2D">面向高校四六级与考研人群的 AI 英语学习应用，包含查词与翻</text>
-    <text x="0" y="162.5" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2D2D2D">译、AI 词汇探索与问答、课程学习、练习与测验、AI 评分与建议</text>
-    <text x="0" y="181.0" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2D2D2D">等核心功能模块，缓解多工具切换造成的学习中断与数据割裂</text>
-    <text x="0" y="210" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2D2D2D"><tspan>需求调研与分析</tspan><tspan fill="#D82E2F"> / </tspan><tspan>竞品分析</tspan><tspan fill="#D82E2F"> / </tspan><tspan>商业方案</tspan><tspan fill="#D82E2F"> / </tspan><tspan>验证与迭代</tspan></text>
-    <rect x="0" y="228" width="360" height="1" fill="#E8E8E8"/>
-    <text x="0" y="254" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#D82E2F">VIEW DETAILS →</text>
+    <text x="0" y="84" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#181818">Wordbout 外语学习软件</text>
+    <text x="0" y="108" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#555555">AI-Enabled | 独立全栈开发</text>
+    <text x="0" y="140" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2D2D2D">面向高校四六级与考研人群的 AI 英语学习应用，包含查词与翻</text>
+    <text x="0" y="158" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2D2D2D">译、AI 词汇探索与问答、课程学习、练习与测验、AI 评分与建议</text>
+    <text x="0" y="176" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2D2D2D">等核心功能模块，缓解多工具切换造成的学习中断与数据割裂</text>
+    <text x="0" y="200" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2D2D2D"><tspan>需求调研与分析</tspan><tspan fill="#D82E2F"> / </tspan><tspan>竞品分析</tspan><tspan fill="#D82E2F"> / </tspan><tspan>商业方案</tspan><tspan fill="#D82E2F"> / </tspan><tspan>验证与迭代</tspan></text>
+    <rect x="0" y="218" width="360" height="1" fill="#E8E8E8"/>
+    <text x="0" y="242" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#D82E2F">VIEW DETAILS →</text>
     </a>
   </g>
-  <g transform="translate(424,920)">
+  <g transform="translate(424,932)">
     <a href="https://github.com/HiKLPA/STRCAT_Online" target="_blank">
     <rect x="0" y="0" width="360" height="1" fill="#181818"/>
     <text x="0" y="52" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="48" font-weight="700" fill="#D82E2F">04</text>
     <text x="360" y="34" text-anchor="end" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#555555">CULTURE · 3D WEB</text>
-    <text x="0" y="96" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#181818">STRCAT 学院 IP 文化交互网站</text>
-    <text x="0" y="118" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#555555">AI Native | 独立全栈开发</text>
-    <text x="0" y="144" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2D2D2D">面向学院文化传播与新生教育场景，通过模板化 AIGC 能力，搭建</text>
-    <text x="0" y="162.5" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2D2D2D">统一的对外文化宣传与院内社交平台，降低学院文化产品的生产与</text>
-    <text x="0" y="181.0" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2D2D2D">分享门槛</text>
-    <text x="0" y="210" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2D2D2D"><tspan>AIGC</tspan><tspan fill="#D82E2F"> / </tspan><tspan>视觉设计</tspan><tspan fill="#D82E2F"> / </tspan><tspan>交互设计</tspan></text>
-    <rect x="0" y="228" width="360" height="1" fill="#E8E8E8"/>
-    <text x="0" y="254" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#D82E2F">VIEW DETAILS →</text>
+    <text x="0" y="84" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#181818">STRCAT 学院 IP 文化交互网站</text>
+    <text x="0" y="108" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#555555">AI Native | 独立全栈开发</text>
+    <text x="0" y="140" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2D2D2D">面向学院文化传播与新生教育场景，通过模板化 AIGC 能力，搭建</text>
+    <text x="0" y="158" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2D2D2D">统一的对外文化宣传与院内社交平台，降低学院文化产品的生产与</text>
+    <text x="0" y="176" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2D2D2D">分享门槛</text>
+    <text x="0" y="200" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" fill="#2D2D2D"><tspan>AIGC</tspan><tspan fill="#D82E2F"> / </tspan><tspan>视觉设计</tspan><tspan fill="#D82E2F"> / </tspan><tspan>交互设计</tspan></text>
+    <rect x="0" y="218" width="360" height="1" fill="#E8E8E8"/>
+    <text x="0" y="242" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#D82E2F">VIEW DETAILS →</text>
     </a>
   </g>
 </svg>

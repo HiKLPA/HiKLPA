@@ -221,24 +221,24 @@ def build_card_group(c, x, y, W, H):
     while tsize > 12 and measure(c["title"], tsize) > CW - 4:
         tsize -= 0.5
     parts.append(
-        f'<text x="0" y="96" font-family="{FONT}" font-size="{tsize:g}" font-weight="700" '
+        f'<text x="0" y="84" font-family="{FONT}" font-size="{tsize:g}" font-weight="700" '
         f'fill="{INK}">{esc(c["title"])}</text>'
     )
     # 副标题
     parts.append(
-        f'<text x="0" y="118" font-family="{FONT}" font-size="12" font-weight="500" '
+        f'<text x="0" y="108" font-family="{FONT}" font-size="12" font-weight="500" '
         f'fill="{MUTED}">{esc(c["subtitle"])}</text>'
     )
     # 描述
-    dy = 144
+    dy = 140
     for ln in wrap(c["desc"], 12, CW - 8)[:3]:
         parts.append(
             f'<text x="0" y="{dy}" font-family="{FONT}" font-size="12" font-weight="500" '
             f'fill="{BODY}">{esc(ln)}</text>'
         )
-        dy += 18.5
+        dy += 18
     # 标签（纯文字，红色斜杠分隔）
-    tag_y = H - 62
+    tag_y = H - 60
     spans = []
     for i, t in enumerate(c["tags"]):
         if i:
@@ -249,7 +249,7 @@ def build_card_group(c, x, y, W, H):
         f'fill="{BODY}">{"".join(spans)}</text>'
     )
     # 底部细线与链接
-    parts.append(f'<rect x="0" y="{H-44}" width="{CW}" height="1" fill="{RULE}"/>')
+    parts.append(f'<rect x="0" y="{H-42}" width="{CW}" height="1" fill="{RULE}"/>')
     parts.append(
         f'<text x="0" y="{H-18}" font-family="{FONT}" font-size="12" font-weight="600" '
         f'fill="{RED}">VIEW DETAILS →</text>'
@@ -291,7 +291,7 @@ def build_profile(avatar_img):
 
     G = 32
     CW = (W - M * 2 - G) // 2
-    CH = 272
+    CH = 260
     BOTTOM = 32
     # 页面比例 2:3（W=816 → H=1224），多余高度留作项目区上方的空白
     H = W * 3 // 2
