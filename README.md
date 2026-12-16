@@ -1,9 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" width="816" alt="HiKLPA — AI Product Manager" />
-</div>
-
-<div align="center">
-  <img src="assets/projects.svg" width="816" alt="HiKLPA — Projects" />
+  <img src="assets/profile.svg" width="816" alt="HiKLPA — AI Product Manager" />
 </div>
 
 <p align="center">

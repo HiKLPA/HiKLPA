@@ -1,12 +1,11 @@
 # -*- coding: utf-8 -*-
-"""生成 GitHub 个人主页所需的 SVG 资源：头像、横幅、项目面板。
+"""生成 GitHub 个人主页所需的 SVG 资源：头像与整页展示图。
 
 用法：
     python scripts/build_assets.py
 输出：
     assets/avatar.png          圆形头像，供横幅内嵌
-    assets/banner.svg          头部横幅：头像、简介、My Projects 标题
-    assets/projects.svg        项目面板：同一背景内 2×2 四张项目卡片
+    assets/profile.svg         个人主页整图：头像、简介与 2×2 项目卡片同处一个背景
 """
 import base64
 import io
@@ -101,10 +100,17 @@ def build_avatar(size=240):
     return out
 
 
-# ---------------------------------------------------------------- 横幅
+# ---------------------------------------------------------------- 个人主页整图
 
-def build_banner(avatar_img):
-    W, H = 816, 470
+def build_profile(avatar_img):
+    W = 816
+    P = 26
+    G = 16
+    CW = (W - P * 2 - G) // 2
+    CH = 292
+    cards_top = 476
+    H = cards_top + CH * 2 + G + P
+
     buf = io.BytesIO()
     avatar_img.save(buf, format="PNG")
     b64 = base64.b64encode(buf.getvalue()).decode("ascii")
@@ -118,18 +124,24 @@ def build_banner(avatar_img):
     ]
     intro = []
     y = 262
-    for i, t in enumerate(lines):
-        fill = "#8b949e"
+    for t in lines:
         intro.append(
             f'<text x="{cx}" y="{y}" text-anchor="middle" font-family="{FONT}" '
-            f'font-size="15.5" fill="{fill}">{esc(t)}</text>'
+            f'font-size="15.5" fill="#8b949e">{esc(t)}</text>'
         )
         y += 26
+
+    cards = []
+    for i, c in enumerate(CARDS):
+        col, row = i % 2, i // 2
+        x = P + col * (CW + G)
+        yy = cards_top + row * (CH + G)
+        cards.append(build_card_group(c, i, x, yy, CW, CH))
 
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="HiKLPA — AI Product Manager">
   <defs>
     <clipPath id="av"><circle cx="{cx}" cy="{cy}" r="{r}"/></clipPath>
-    <radialGradient id="glow" cx="50%" cy="22%" r="60%">
+    <radialGradient id="glow" cx="50%" cy="18%" r="65%">
       <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.10"/>
       <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
     </radialGradient>
@@ -142,9 +154,10 @@ def build_banner(avatar_img):
   {chr(10).join("  " + s for s in intro).strip()}
   <text x="{cx}" y="424" text-anchor="middle" font-family="{FONT}" font-size="27" font-weight="700" fill="#e6edf3">My Projects</text>
   <rect x="{cx-24}" y="440" width="48" height="4" rx="2" fill="#58a6ff"/>
+{chr(10).join(cards)}
 </svg>
 '''
-    path = os.path.join(ASSETS, "banner.svg")
+    path = os.path.join(ASSETS, "profile.svg")
     with open(path, "w", encoding="utf-8", newline="\n") as f:
         f.write(svg)
     return path
@@ -269,44 +282,11 @@ def build_card_group(c, idx, x, y, W, H):
   </g>'''
 
 
-def build_projects():
-    W = 816
-    P = 26
-    G = 16
-    CW = (W - P * 2 - G) // 2
-    CH = 292
-    H = P * 2 + CH * 2 + G
-    cards = []
-    for i, c in enumerate(CARDS):
-        col, row = i % 2, i // 2
-        x = P + col * (CW + G)
-        y = P + row * (CH + G)
-        cards.append(build_card_group(c, i, x, y, CW, CH))
-
-    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="HiKLPA — Projects">
-  <defs>
-    <radialGradient id="panelGlow" cx="50%" cy="0%" r="70%">
-      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
-  <rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="18" fill="#0d1117" stroke="#21262d"/>
-  <rect x="1" y="1" width="{W-2}" height="{H-2}" rx="18" fill="url(#panelGlow)"/>
-{chr(10).join(cards)}
-</svg>
-'''
-    path = os.path.join(ASSETS, "projects.svg")
-    with open(path, "w", encoding="utf-8", newline="\n") as f:
-        f.write(svg)
-    return path
-
-
 def main():
     os.makedirs(ASSETS, exist_ok=True)
     av = build_avatar()
     print("avatar:", AVATAR_OUT)
-    print("banner:", build_banner(av))
-    print("projects:", build_projects())
+    print("profile:", build_profile(av))
 
 
 if __name__ == "__main__":
