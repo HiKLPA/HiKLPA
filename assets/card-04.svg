@@ -8,7 +8,7 @@
   <rect x="0" y="0" width="408" height="290" fill="#F4F4F5"/>
   <g transform="translate(16,16)">
 <rect x="0" y="0" width="360" height="1" fill="#E0E0E0"/>
-    <text x="0" y="52" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="48" font-weight="700" letter-spacing="-0.25" fill="#C84128">04</text>
+    <text x="0" y="52" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="48" font-weight="700" letter-spacing="-0.25" fill="#C33C28">04</text>
     <text x="360" y="26.4" text-anchor="end" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" letter-spacing="-0.25" font-weight="600" fill="#717171">AIGC CULTURE</text>
     <text x="0" y="84" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#222222">STRCAT 学院 IP 文化交互网站</text>
     <text x="0" y="108" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#717171">AIGC / 视觉设计 / 交互设计</text>
@@ -16,7 +16,7 @@
     <text x="0" y="158" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#2C2C2C">统一的对外文化宣传与院内社交平台，降低学院文化产品的生产与</text>
     <text x="0" y="176" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#2C2C2C">分享门槛</text>
     <rect x="0" y="200" width="360" height="1" fill="#E0E0E0"/>
-    <rect x="-2" y="217" width="6" height="6" fill="#C84128"/>
-    <text x="12" y="224" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" letter-spacing="-0.25" fill="#C84128">DETAILS</text>
+    <rect x="0" y="217" width="6" height="6" fill="#C33C28"/>
+    <text x="14" y="224" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" letter-spacing="-0.25" fill="#C33C28">DETAILS</text>
   </g>
 </svg>

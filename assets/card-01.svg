@@ -8,7 +8,7 @@
   <rect x="0" y="0" width="408" height="258" fill="#F4F4F5"/>
   <g transform="translate(32,0)">
 <rect x="0" y="0" width="360" height="1" fill="#E0E0E0"/>
-    <text x="0" y="52" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="48" font-weight="700" letter-spacing="-0.25" fill="#C84128">01</text>
+    <text x="0" y="52" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="48" font-weight="700" letter-spacing="-0.25" fill="#C33C28">01</text>
     <text x="360" y="26.4" text-anchor="end" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" letter-spacing="-0.25" font-weight="600" fill="#717171">AI ROBOT INTERACTION</text>
     <text x="0" y="84" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#222222">PrimebotX 机器人智能情感交互平台</text>
     <text x="0" y="108" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#717171">需求调研与分析 / 交互设计 / LLM 约束</text>
@@ -16,7 +16,7 @@
     <text x="0" y="158" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#2C2C2C">持、对话仿真与动态感知水平，定制以启元机器人为硬件载体的 AI</text>
     <text x="0" y="176" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#2C2C2C">虚拟增值服务及交互平台</text>
     <rect x="0" y="200" width="360" height="1" fill="#E0E0E0"/>
-    <rect x="-2" y="217" width="6" height="6" fill="#C84128"/>
-    <text x="12" y="224" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" letter-spacing="-0.25" fill="#C84128">DETAILS</text>
+    <rect x="0" y="217" width="6" height="6" fill="#C33C28"/>
+    <text x="14" y="224" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" letter-spacing="-0.25" fill="#C33C28">DETAILS</text>
   </g>
 </svg>

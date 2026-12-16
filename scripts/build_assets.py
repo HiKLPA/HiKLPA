@@ -31,7 +31,7 @@ INK = "#222222"
 BODY = "#2C2C2C"
 MUTED = "#717171"
 RULE = "#E0E0E0"
-RED = "#C84128"
+RED = "#C33C28"
 BG = "#F4F4F5"
 
 # 版式常量
@@ -245,10 +245,10 @@ def build_card_group(c, x, y, W, H):
     # 底部细线与链接
     parts.append(f'<rect x="0" y="{H-42}" width="{CW}" height="1" fill="{RULE}"/>')
     parts.append(
-        f'<rect x="-2" y="{H-25}" width="6" height="6" fill="{RED}"/>'
+        f'<rect x="0" y="{H-25}" width="6" height="6" fill="{RED}"/>'
     )
     parts.append(
-        f'<text x="12" y="{H-18}" font-family="{FONT}" font-size="12" font-weight="600" letter-spacing="-0.25" '
+        f'<text x="14" y="{H-18}" font-family="{FONT}" font-size="12" font-weight="600" letter-spacing="-0.25" '
         f'fill="{RED}">DETAILS</text>'
     )
 
