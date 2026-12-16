@@ -17,6 +17,7 @@ import re
 from xml.sax.saxutils import escape
 
 from PIL import Image, ImageOps
+from fontTools.ttLib import TTFont
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ASSETS = os.path.join(ROOT, "assets")
@@ -123,6 +124,31 @@ def font_css():
     return "<style>\n" + "\n".join(faces) + "\n</style>"
 
 
+# ---------------------------------------------------------------- 真实字宽（用于标题自适应）
+
+_BARLOW = TTFont(os.path.join(FONTS, "Barlow-700.woff2"))
+_NOTO = TTFont(os.path.join(FONTS, "NotoSansSC-sub.woff2"))
+
+
+def _adv(font, ch):
+    cmap = font.getBestCmap()
+    g = cmap.get(ord(ch))
+    if g is None:
+        return None
+    return font["hmtx"][g][0] / font["head"].unitsPerEm
+
+
+def measure(s, size):
+    """按内嵌字体的真实字宽计算像素宽度。"""
+    w = 0.0
+    for ch in s:
+        a = _adv(_BARLOW, ch)
+        if a is None:
+            a = _adv(_NOTO, ch)
+        w += (1.0 if a is None else a) * size
+    return w
+
+
 # ---------------------------------------------------------------- 头像
 
 def build_avatar(size=256):
@@ -138,37 +164,37 @@ CARDS = [
     dict(
         no="01",
         kicker="ROBOTICS · AI INTERACTION",
-        title="PrimebotX 人机 AI 交互控制台",
-        subtitle="校企合作科研 · 二次开发与软硬件交互设计",
-        desc="为启元机器人定制商业化场景的 AI 增值服务，围绕导览与学习场景搭建交互路径，输出需求池与技术选型，交付可调试 MVP。",
-        tags=["需求分析", "交互设计", "LLM 约束", "MVP"],
+        title="PrimebotX AI Native 机器人智能情感交互平台",
+        subtitle="需求分析与软硬件交互设计",
+        desc="校企合作科研项目，为提高特定商业化场景中人机交互的情感支持、对话仿真与动态感知水平，定制以启元机器人为硬件载体的 AI 虚拟增值服务及交互平台",
+        tags=["需求调研与分析", "交互设计", "LLM 约束"],
         href="https://github.com/HiKLPA/PrimebotX",
     ),
     dict(
         no="02",
         kicker="TRAFFIC · SIMULATION",
         title="车路云 AI 交通动态管控平台",
-        subtitle="竞赛项目 · toB / toG 交管调控仿真平台",
-        desc="以 AI 大模型完成方案落地前的策略演算，结合官方文档梳理竞品与差异化定位，产出需求池、优先级与验收口径。",
-        tags=["需求定义", "竞品分析", "护栏设计", "验收口径"],
+        subtitle="需求分析与 AI 功能设计",
+        desc="响应国家“人工智能+交通运输”相关政策，打造 toB / toG 的交通管控方案验证平台，主要通过 AI 为企业与交管部门提供多维度校验策略与高仿真参考结论",
+        tags=["需求调研与分析", "竞品分析", "LLM 约束"],
         href="https://github.com/HiKLPA/Dynamic_Traffic",
     ),
     dict(
         no="03",
         kicker="EDTECH · FULL-STACK",
-        title="Wordbout 融合 AI 的外语学习软件",
+        title="Wordbout AI-Enabled 外语学习软件",
         subtitle="独立全栈开发",
-        desc="面向四六级与考研人群的 AI 英语学习应用，拆解学习链路断点，划分免费与阶梯付费权益，以 Expo 与 React Native 交付可装机 MVP。",
-        tags=["学习链路", "商业化", "Expo / RN", "原型设计"],
+        desc="面向高校四六级与考研人群的 AI 英语学习应用，包含查词与翻译、AI 词汇探索与问答、课程与课本学习、练习与测验、AI 评分与建议等核心功能模块，缓解多工具切换造成的学习中断与数据割裂",
+        tags=["需求调研与分析", "竞品分析", "商业方案", "验证与迭代"],
         href="https://github.com/HiKLPA/Wordbout",
     ),
     dict(
         no="04",
         kicker="CULTURE · 3D WEB",
-        title="学院 IP 文化 AI 交互网站",
+        title="STRCAT AI Native 学院 IP 文化交互网站",
         subtitle="独立全栈开发",
-        desc="面向学院传播与新生教育的文化交互站点，界定视觉语言与内容边界，以 AI 建模与开源动效实现轻量交互验证。",
-        tags=["需求调研", "视觉体系", "Blender", "Three.js"],
+        desc="面向学院文化传播与新生教育场景，通过模板化 AIGC 能力，搭建统一的对外文化宣传与院内社交平台，降低学院文化产品的生产与分享门槛",
+        tags=["AIGC", "视觉设计", "交互设计"],
         href="https://github.com/HiKLPA/STRCAT_Online",
     ),
 ]
@@ -190,9 +216,12 @@ def build_card_group(c, x, y, W, H):
         f'<text x="{CW}" y="34" text-anchor="end" font-family="{FONT}" font-size="12" '
         f'font-weight="600" fill="{MUTED}">{esc(c["kicker"])}</text>'
     )
-    # 标题
+    # 标题（过长时自动缩字号，保证不越过卡片宽度）
+    tsize = 20.0
+    while tsize > 12 and measure(c["title"], tsize) > CW - 4:
+        tsize -= 0.5
     parts.append(
-        f'<text x="0" y="96" font-family="{FONT}" font-size="20" font-weight="700" '
+        f'<text x="0" y="96" font-family="{FONT}" font-size="{tsize:g}" font-weight="700" '
         f'fill="{INK}">{esc(c["title"])}</text>'
     )
     # 副标题
