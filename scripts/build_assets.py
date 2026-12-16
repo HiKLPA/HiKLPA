@@ -128,7 +128,6 @@ def font_css():
 def build_avatar(size=216):
     src = AVATAR_SRC if os.path.exists(AVATAR_SRC) else AVATAR_OUT
     im = Image.open(src).convert("RGB").resize((size, size), Image.LANCZOS)
-    im = ImageOps.grayscale(im).convert("RGB")
     im.save(AVATAR_OUT)
     return im
 
@@ -288,8 +287,7 @@ def build_profile(avatar_img):
   <text x="{M}" y="132" font-family="{FONT}" font-size="78" font-weight="800" letter-spacing="-2" fill="{INK}">HiKLPA<tspan fill="{RED}">.</tspan></text>
   <text x="{M}" y="168" font-family="{FONT}" font-size="19" font-weight="600" fill="{INK}">AI Product Manager &amp; Full-stack Developer</text>
   {chr(10).join("  " + s for s in meta_svg).strip()}
-  <rect x="{ax}" y="{ay}" width="{AV}" height="{AV}" fill="none" stroke="{INK}" stroke-width="1.5"/>
-  <image x="{ax+3}" y="{ay+3}" width="{AV-6}" height="{AV-6}" href="data:image/png;base64,{b64}" preserveAspectRatio="xMidYMid slice"/>
+  <image x="{ax}" y="{ay}" width="{AV}" height="{AV}" href="data:image/png;base64,{b64}" preserveAspectRatio="xMidYMid slice"/>
 
   <!-- 分隔线与栏目 -->
   <rect x="{M}" y="266" width="{W - M*2}" height="1.5" fill="{INK}"/>
