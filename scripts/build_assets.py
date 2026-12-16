@@ -294,6 +294,9 @@ def build_profile(avatar_img):
   <rect x="{M}" y="32" width="8" height="8" fill="{RED}"/>
   <text x="{M+20}" y="41" font-family="{FONT}" font-size="11" font-weight="600" fill="{INK}">PORTFOLIO — AI PRODUCT MANAGER</text>
   <text x="{M-6}" y="132" font-family="{FONT}" font-size="96" font-weight="700" fill="{INK}">HiKLPA<tspan fill="{RED}">.</tspan></text>
+  <!-- i 上方的点染红：用裁剪区只覆盖圆点所在高度 -->
+  <clipPath id="i-dot"><rect x="{M-6+measure('H',96)-2:.2f}" y="60" width="28" height="20"/></clipPath>
+  <text x="{M-6}" y="132" font-family="{FONT}" font-size="96" font-weight="700" fill="{RED}" clip-path="url(#i-dot)">HiKLPA</text>
   <text x="{M}" y="{ay+AV}" font-family="{FONT}" font-size="18" font-weight="600" fill="{INK}">AI Product Manager &amp; Full-stack Developer</text>
   {chr(10).join("  " + s for s in meta_svg).strip()}
   <image x="{ax}" y="{ay}" width="{AV}" height="{AV}" href="data:image/png;base64,{b64}" preserveAspectRatio="xMidYMid slice"/>
