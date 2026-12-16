@@ -10,7 +10,7 @@
   <!-- 页眉 -->
   <rect x="32" y="32" width="10" height="10" fill="#D82E2F"/>
   <text x="52" y="41" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11" font-weight="600" fill="#181818">PORTFOLIO — AI PRODUCT MANAGER</text>
-  <text x="32" y="132" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="96" font-weight="700" fill="#181818">HiKLPA<tspan fill="#D82E2F">.</tspan></text>
+  <text x="26" y="132" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="96" font-weight="700" fill="#181818">HiKLPA<tspan fill="#D82E2F">.</tspan></text>
   <text x="32" y="160" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="600" fill="#181818">AI Product Manager &amp; Full-stack Developer</text>
   <text x="32" y="188" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" fill="#555555">Sun Yat-sen University · Software Engineering</text>
   <text x="32" y="209" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" fill="#555555">Focus on AI product design and LLM interaction.</text>
