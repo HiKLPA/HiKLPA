@@ -163,7 +163,7 @@ def build_avatar(size=256):
 CARDS = [
     dict(
         no="01",
-        kicker="ROBOTICS · AI INTERACTION",
+        kicker="AI ROBOT INTERACTION",
         title="PrimebotX 机器人智能情感交互平台",
         subtitle="AI Native | 需求分析与软硬件交互设计",
         desc="校企合作科研项目，为提高特定商业化场景中人机交互的情感支持、对话仿真与动态感知水平，定制以启元机器人为硬件载体的 AI 虚拟增值服务及交互平台",
@@ -172,7 +172,7 @@ CARDS = [
     ),
     dict(
         no="02",
-        kicker="TRAFFIC · SIMULATION",
+        kicker="AI STRATEGY SIMULATION",
         title="车路云 AI 交通动态管控平台",
         subtitle="AI Native | 需求分析与 AI 功能设计",
         desc="响应国家“人工智能+交通运输”相关政策，打造 toB / toG 的交通管控方案验证平台，主要通过 AI 为企业与交管部门提供多维度校验策略与高仿真参考结论",
@@ -181,7 +181,7 @@ CARDS = [
     ),
     dict(
         no="03",
-        kicker="EDTECH · FULL-STACK",
+        kicker="AI LEARNING",
         title="Wordbout 外语学习软件",
         subtitle="AI-Enabled | 独立全栈开发",
         desc="面向高校四六级与考研人群的 AI 英语学习应用，包含查词与翻译、AI 词汇探索与问答、课程学习、练习与测验、AI 评分与建议等核心功能模块，缓解多工具切换造成的学习中断与数据割裂",
@@ -190,7 +190,7 @@ CARDS = [
     ),
     dict(
         no="04",
-        kicker="CULTURE · 3D WEB",
+        kicker="AIGC CULTURE",
         title="STRCAT 学院 IP 文化交互网站",
         subtitle="AI Native | 独立全栈开发",
         desc="面向学院文化传播与新生教育场景，通过模板化 AIGC 能力，搭建统一的对外文化宣传与院内社交平台，降低学院文化产品的生产与分享门槛",
