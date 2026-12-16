@@ -26,12 +26,12 @@ AVATAR_OUT = os.path.join(ASSETS, "avatar.png")
 
 FONT = "'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif"
 
-INK = "#111111"
-BODY = "#3d3d3d"
-MUTED = "#6b6b6b"
-RULE = "#d9d9d9"
-RED = "#e4002b"
-BG = "#ffffff"
+INK = "#181818"
+BODY = "#2D2D2D"
+MUTED = "#E8E8E8"
+RULE = "#E8E8E8"
+RED = "#D82E2F"
+BG = "#F5F5F5"
 
 # ---------------------------------------------------------------- 文本宽度估算
 
@@ -281,7 +281,6 @@ def build_profile(avatar_img):
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="HiKLPA — AI Product Manager">
   {font_css()}
   <rect x="0" y="0" width="{W}" height="{H}" fill="{BG}"/>
-  <rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" fill="none" stroke="#e3e3e3"/>
 
   <!-- 页眉 -->
   <rect x="{M}" y="32" width="10" height="10" fill="{RED}"/>
