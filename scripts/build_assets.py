@@ -283,7 +283,7 @@ def header_path(text, cap_px=13, x_left=67, baseline=45, ls=0.25):
             parts.append(f'<path transform="translate({x:.1f},0)" d="{d}"/>')
         x += f["hmtx"][g][0] - ls / sc
     body = "\n    ".join(parts)
-    return (f'<g transform="translate({x0:.3f},{baseline}) scale({sc:.6f},{-sc:.6f})" fill="{{MUTED}}">\n'
+    return (f'<g transform="translate({x0:.3f},{baseline}) scale({sc:.6f},{-sc:.6f})" fill="{MUTED}">\n'
             f'    {body}\n  </g>')
 
 
