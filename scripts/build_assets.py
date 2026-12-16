@@ -263,8 +263,10 @@ def build_profile(avatar_img):
     G = 32
     CW = (W - M * 2 - G) // 2
     CH = 272
-    top = 326
-    H = top + CH * 2 + G + 40
+    BOTTOM = 40
+    # 页面比例 2:3（W=816 → H=1224），多余高度留作项目区上方的空白
+    H = W * 3 // 2
+    top = H - BOTTOM - (CH * 2 + G)
     cards = []
     for i, c in enumerate(CARDS):
         col, row = i % 2, i // 2
@@ -292,7 +294,6 @@ def build_profile(avatar_img):
   <!-- 分隔线与栏目 -->
   <rect x="{M}" y="266" width="{W - M*2}" height="1.5" fill="{INK}"/>
   <text x="{M}" y="302" font-family="{FONT}" font-size="14" font-weight="700" letter-spacing="2.2" fill="{INK}">SELECTED PROJECTS</text>
-  <text x="{W-M}" y="302" text-anchor="end" font-family="{FONT}" font-size="11" font-weight="500" letter-spacing="1.4" fill="{MUTED}">01 — 04</text>
 
   <!-- 网格分隔线 -->
   <rect x="{div_x}" y="{top}" width="1" height="{grid_bottom - top}" fill="{RULE}"/>
