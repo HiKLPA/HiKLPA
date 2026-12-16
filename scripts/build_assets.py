@@ -291,7 +291,7 @@ def build_profile(avatar_img):
 
   <!-- 页眉 -->
   <rect x="{M}" y="32" width="13" height="13" fill="{INK}"/>
-  <text x="{M+34}" y="41" font-family="{FONT}" font-size="12" font-weight="500" letter-spacing="-0.25" fill="{MUTED}">PORTFOLIO — 1157559639@qq.com</text>
+  <text x="{M+34}" y="41" font-family="{FONT}" font-size="14" font-weight="500" letter-spacing="-0.25" fill="{MUTED}">PORTFOLIO — 1157559639@qq.com</text>
   <text x="{M-6}" y="130.4" font-family="{FONT}" font-size="96" font-weight="700" letter-spacing="-0.25" fill="{INK}">HiKLPA<tspan fill="{RED}">.</tspan></text>
   <!-- i 上方的点染红：用裁剪区只覆盖圆点所在高度 -->
   <clipPath id="i-dot"><rect x="{M-6+measure('H',96)-2:.2f}" y="60" width="28" height="20"/></clipPath>

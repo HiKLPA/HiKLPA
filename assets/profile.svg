@@ -9,7 +9,7 @@
 
   <!-- 页眉 -->
   <rect x="32" y="32" width="13" height="13" fill="#222222"/>
-  <text x="66" y="41" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="500" letter-spacing="-0.25" fill="#717171">PORTFOLIO — 1157559639@qq.com</text>
+  <text x="66" y="41" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" letter-spacing="-0.25" fill="#717171">PORTFOLIO — 1157559639@qq.com</text>
   <text x="26" y="130.4" font-family="'Barlow', 'Source Han Sans SC', 'Noto Sans SC', 'Source Han Sans CN', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="96" font-weight="700" letter-spacing="-0.25" fill="#222222">HiKLPA<tspan fill="#D82E2F">.</tspan></text>
   <!-- i 上方的点染红：用裁剪区只覆盖圆点所在高度 -->
   <clipPath id="i-dot"><rect x="84.29" y="60" width="28" height="20"/></clipPath>
