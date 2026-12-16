@@ -1,12 +1,12 @@
 # -*- coding: utf-8 -*-
-"""生成 GitHub 个人主页所需的 SVG 资源：头像、横幅、四张项目卡片。
+"""生成 GitHub 个人主页所需的 SVG 资源：头像、横幅、项目面板。
 
 用法：
     python scripts/build_assets.py
 输出：
     assets/avatar.png          圆形头像，供横幅内嵌
     assets/banner.svg          头部横幅：头像、简介、My Projects 标题
-    assets/project-*.svg       四张项目卡片
+    assets/projects.svg        项目面板：同一背景内 2×2 四张项目卡片
 """
 import base64
 import io
@@ -196,73 +196,106 @@ CARDS = [
 ]
 
 
-def build_card(c):
-    W, H = 400, 344
-    PAD = 26
-    CW = W - PAD * 2
-    COVER = 108
+CARD_LINKS = {
+    "project-primebotx.svg": "https://github.com/HiKLPA/PrimebotX",
+    "project-traffic.svg": "https://github.com/HiKLPA/Dynamic_Traffic",
+    "project-wordbout.svg": "https://github.com/HiKLPA/Wordbout",
+    "project-campus.svg": "https://github.com/HiKLPA/STRCAT_Online",
+}
 
+
+def build_card_group(c, idx, x, y, W, H):
+    PAD = 22
+    CW = W - PAD * 2
+    COVER = 100
+    uid = "c%d" % idx
     parts = []
-    # 标题
-    y = COVER + 32
-    title_lines = wrap(c["title"], 20, CW)
-    for i, ln in enumerate(title_lines[:2]):
+
+    ty = COVER + 30
+    title_lines = wrap(c["title"], 19, CW)
+    for ln in title_lines[:2]:
         parts.append(
-            f'<text x="{PAD}" y="{y}" font-family="{FONT}" font-size="20" font-weight="700" fill="#f0f6fc">{esc(ln)}</text>'
+            f'<text x="{PAD}" y="{ty}" font-family="{FONT}" font-size="19" font-weight="700" fill="#f0f6fc">{esc(ln)}</text>'
         )
-        y += 26
-    y = y - 26 + 22
-    # 副标题
+        ty += 25
+    ty = ty - 25 + 21
     parts.append(
-        f'<text x="{PAD}" y="{y}" font-family="{FONT}" font-size="12.5" fill="#8b949e">{esc(c["subtitle"])}</text>'
+        f'<text x="{PAD}" y="{ty}" font-family="{FONT}" font-size="12" fill="#8b949e">{esc(c["subtitle"])}</text>'
     )
-    y += 24
-    # 描述
-    for ln in wrap(c["desc"], 13, CW)[:3]:
+    ty += 23
+    for ln in wrap(c["desc"], 12.5, CW)[:3]:
         parts.append(
-            f'<text x="{PAD}" y="{y}" font-family="{FONT}" font-size="13" fill="#8b949e">{esc(ln)}</text>'
+            f'<text x="{PAD}" y="{ty}" font-family="{FONT}" font-size="12.5" fill="#8b949e">{esc(ln)}</text>'
         )
-        y += 19
-    # 标签
-    y = y - 19 + 18
-    x = PAD
+        ty += 18.5
+    ty = ty - 18.5 + 17
+    tx = PAD
     for t in c["tags"]:
         tw = text_w(t, 11.5)
         pw = tw + 20
-        if x + pw > W - PAD + 2:
-            x = PAD
-            y += 28
+        if tx + pw > W - PAD + 2:
+            tx = PAD
+            ty += 27
         parts.append(
-            f'<rect x="{x:.1f}" y="{y:.1f}" width="{pw:.1f}" height="22" rx="6" fill="#1f6feb" fill-opacity="0.18"/>'
-            f'<text x="{x+10:.1f}" y="{y+15:.1f}" font-family="{FONT}" font-size="11.5" fill="#79c0ff">{esc(t)}</text>'
+            f'<rect x="{tx:.1f}" y="{ty:.1f}" width="{pw:.1f}" height="21" rx="6" fill="#1f6feb" fill-opacity="0.18"/>'
+            f'<text x="{tx+10:.1f}" y="{ty+14.5:.1f}" font-family="{FONT}" font-size="11.5" fill="#79c0ff">{esc(t)}</text>'
         )
-        x += pw + 7
-    # 底部链接文案
+        tx += pw + 7
     parts.append(
-        f'<text x="{PAD}" y="{H-20}" font-family="{FONT}" font-size="13" font-weight="600" fill="#58a6ff">View Details →</text>'
+        f'<text x="{PAD}" y="{H-18}" font-family="{FONT}" font-size="12.5" font-weight="600" fill="#58a6ff">View Details →</text>'
     )
 
-    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{esc(c['title'])}">
+    href = CARD_LINKS.get(c["file"], "#")
+    return f'''  <g transform="translate({x},{y})">
+    <a href="{href}" target="_blank">
+    <defs>
+      <clipPath id="{uid}"><rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="12"/></clipPath>
+      <linearGradient id="g{idx}" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="{c['c1']}"/>
+        <stop offset="100%" stop-color="{c['c2']}"/>
+      </linearGradient>
+    </defs>
+    <g clip-path="url(#{uid})">
+      <rect x="0" y="0" width="{W}" height="{H}" fill="#161b22"/>
+      <rect x="0" y="0" width="{W}" height="{COVER}" fill="url(#g{idx})"/>
+      <circle cx="{W-40}" cy="8" r="66" fill="#ffffff" fill-opacity="0.07"/>
+      <circle cx="{W-16}" cy="84" r="36" fill="#ffffff" fill-opacity="0.08"/>
+      <text x="{W-22}" y="80" text-anchor="end" font-family="{FONT}" font-size="68" font-weight="800" fill="#ffffff" fill-opacity="0.18">{c['no']}</text>
+      <text x="{PAD}" y="82" font-family="{FONT}" font-size="10" font-weight="600" letter-spacing="1.5" fill="#ffffff" fill-opacity="0.95">{esc(c['kicker'])}</text>
+    </g>
+    <rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="12" fill="none" stroke="#30363d"/>
+    {chr(10).join("    " + p for p in parts).strip()}
+    </a>
+  </g>'''
+
+
+def build_projects():
+    W = 816
+    P = 26
+    G = 16
+    CW = (W - P * 2 - G) // 2
+    CH = 292
+    H = P * 2 + CH * 2 + G
+    cards = []
+    for i, c in enumerate(CARDS):
+        col, row = i % 2, i // 2
+        x = P + col * (CW + G)
+        y = P + row * (CH + G)
+        cards.append(build_card_group(c, i, x, y, CW, CH))
+
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="HiKLPA — Projects">
   <defs>
-    <clipPath id="card"><rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="14"/></clipPath>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="{c['c1']}"/>
-      <stop offset="100%" stop-color="{c['c2']}"/>
-    </linearGradient>
+    <radialGradient id="panelGlow" cx="50%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
   </defs>
-  <g clip-path="url(#card)">
-    <rect x="0" y="0" width="{W}" height="{H}" fill="#161b22"/>
-    <rect x="0" y="0" width="{W}" height="{COVER}" fill="url(#g)"/>
-    <circle cx="{W-44}" cy="10" r="72" fill="#ffffff" fill-opacity="0.07"/>
-    <circle cx="{W-18}" cy="92" r="40" fill="#ffffff" fill-opacity="0.08"/>
-    <text x="{W-26}" y="86" text-anchor="end" font-family="{FONT}" font-size="74" font-weight="800" fill="#ffffff" fill-opacity="0.18">{c['no']}</text>
-    <text x="{PAD}" y="88" font-family="{FONT}" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#ffffff" fill-opacity="0.95">{esc(c['kicker'])}</text>
-  </g>
-  <rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="14" fill="none" stroke="#30363d"/>
-  {chr(10).join("  " + p for p in parts).strip()}
+  <rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="18" fill="#0d1117" stroke="#21262d"/>
+  <rect x="1" y="1" width="{W-2}" height="{H-2}" rx="18" fill="url(#panelGlow)"/>
+{chr(10).join(cards)}
 </svg>
 '''
-    path = os.path.join(ASSETS, c["file"])
+    path = os.path.join(ASSETS, "projects.svg")
     with open(path, "w", encoding="utf-8", newline="\n") as f:
         f.write(svg)
     return path
@@ -273,8 +306,7 @@ def main():
     av = build_avatar()
     print("avatar:", AVATAR_OUT)
     print("banner:", build_banner(av))
-    for c in CARDS:
-        print("card:", build_card(c))
+    print("projects:", build_projects())
 
 
 if __name__ == "__main__":
