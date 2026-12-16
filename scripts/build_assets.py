@@ -312,7 +312,7 @@ def build_profile(avatar_img):
   <rect x="0" y="0" width="{W}" height="{H}" fill="{BG}"/>
 
   <!-- 页眉 -->
-  <rect x="{M}" y="32" width="10" height="10" fill="{RED}"/>
+  <rect x="{M}" y="32" width="8" height="8" fill="{RED}"/>
   <text x="{M+20}" y="41" font-family="{FONT}" font-size="11" font-weight="600" fill="{INK}">PORTFOLIO — AI PRODUCT MANAGER</text>
   <text x="{M-6}" y="132" font-family="{FONT}" font-size="96" font-weight="700" fill="{INK}">HiKLPA<tspan fill="{RED}">.</tspan></text>
   <text x="{M}" y="{ay+AV}" font-family="{FONT}" font-size="18" font-weight="600" fill="{INK}">AI Product Manager &amp; Full-stack Developer</text>
