@@ -224,10 +224,10 @@ def build_card_group(c, x, y, W, H):
         f'<text x="0" y="84" font-family="{FONT}" font-size="{tsize:g}" font-weight="700" '
         f'fill="{INK}">{esc(c["title"])}</text>'
     )
-    # 副标题
+    # 标签行（位于标题下方，辅助灰）
     parts.append(
         f'<text x="0" y="108" font-family="{FONT}" font-size="12" font-weight="500" '
-        f'fill="{MUTED}">{esc(c["subtitle"])}</text>'
+        f'fill="{MUTED}">{esc(" / ".join(c["tags"]))}</text>'
     )
     # 描述
     dy = 140
@@ -237,17 +237,6 @@ def build_card_group(c, x, y, W, H):
             f'fill="{BODY}">{esc(ln)}</text>'
         )
         dy += 18
-    # 标签（纯文字，红色斜杠分隔）
-    tag_y = H - 60
-    spans = []
-    for i, t in enumerate(c["tags"]):
-        if i:
-            spans.append(f'<tspan fill="{RED}"> / </tspan>')
-        spans.append(f'<tspan>{esc(t)}</tspan>')
-    parts.append(
-        f'<text x="0" y="{tag_y}" font-family="{FONT}" font-size="12" font-weight="500" '
-        f'fill="{BODY}">{"".join(spans)}</text>'
-    )
     # 底部细线与链接
     parts.append(f'<rect x="0" y="{H-42}" width="{CW}" height="1" fill="{RULE}"/>')
     parts.append(
@@ -291,7 +280,7 @@ def build_profile(avatar_img):
 
     G = 32
     CW = (W - M * 2 - G) // 2
-    CH = 260
+    CH = 242
     BOTTOM = 32
     # 页面比例 2:3（W=816 → H=1224），多余高度留作项目区上方的空白
     H = W * 3 // 2
