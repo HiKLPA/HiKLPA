@@ -286,7 +286,7 @@ def build_profile(avatar_img):
   <!-- 页眉 -->
   <rect x="{M}" y="32" width="10" height="10" fill="{RED}"/>
   <text x="{M+20}" y="41" font-family="{FONT}" font-size="11" font-weight="600" fill="{INK}">PORTFOLIO — AI PRODUCT MANAGER</text>
-  <text x="{M}" y="132" font-family="{FONT}" font-size="80" font-weight="800" fill="{INK}">HiKLPA<tspan fill="{RED}">.</tspan></text>
+  <text x="{M}" y="132" font-family="{FONT}" font-size="96" font-weight="800" fill="{INK}">HiKLPA<tspan fill="{RED}">.</tspan></text>
   <text x="{M}" y="168" font-family="{FONT}" font-size="18" font-weight="600" fill="{INK}">AI Product Manager &amp; Full-stack Developer</text>
   {chr(10).join("  " + s for s in meta_svg).strip()}
   <image x="{ax}" y="{ay}" width="{AV}" height="{AV}" href="data:image/png;base64,{b64}" preserveAspectRatio="xMidYMid slice"/>
